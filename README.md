@@ -30,5 +30,7 @@
 - [Соло-інтерпренери](https://olganewlife2355.github.io/taro-rozklady/solo/)
 - [Коучі](https://olganewlife2355.github.io/taro-rozklady/coaches/)
 - [Перукарі](https://olganewlife2355.github.io/taro-rozklady/hairdressers/)
+- [Стилісти](https://olganewlife2355.github.io/taro-rozklady/stylists/)
+- [Мами](https://olganewlife2355.github.io/taro-rozklady/moms/)
 
 Розклади мають суто розважальний характер.
