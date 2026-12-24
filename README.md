@@ -41,5 +41,6 @@
 - [Візажисти](https://olganewlife2355.github.io/taro-rozklady/makeup-artists/)
 - [Мами](https://olganewlife2355.github.io/taro-rozklady/moms/)
 - [Самотні серця](https://olganewlife2355.github.io/taro-rozklady/hearts/)
+- [Любителі філософії](https://olganewlife2355.github.io/taro-rozklady/philosophy/)
 
 Розклади мають суто розважальний характер.
