@@ -6,6 +6,8 @@
 
 - [Власники компаній](https://olganewlife2355.github.io/taro-rozklady/owners/)
 - [Керівники](https://olganewlife2355.github.io/taro-rozklady/managers/)
+- [HR-директори](https://olganewlife2355.github.io/taro-rozklady/hr-directors/)
+- [Юридичні директори](https://olganewlife2355.github.io/taro-rozklady/legal-directors/)
 - [Корпоративні юристи](https://olganewlife2355.github.io/taro-rozklady/lawyers/)
 - [Фінансисти](https://olganewlife2355.github.io/taro-rozklady/finance/)
 - [Логісти](https://olganewlife2355.github.io/taro-rozklady/logistics/)
@@ -23,6 +25,7 @@
 - [User acquisition](https://olganewlife2355.github.io/taro-rozklady/ua/)
 - [Креативні продюсери](https://olganewlife2355.github.io/taro-rozklady/producers/)
 - [Дизайнери](https://olganewlife2355.github.io/taro-rozklady/designers/)
+- [Готелі й ресторани](https://olganewlife2355.github.io/taro-rozklady/hospitality/)
 - [Соло-інтерпренери](https://olganewlife2355.github.io/taro-rozklady/solo/)
 - [Коучі](https://olganewlife2355.github.io/taro-rozklady/coaches/)
 - [Перукарі](https://olganewlife2355.github.io/taro-rozklady/hairdressers/)
