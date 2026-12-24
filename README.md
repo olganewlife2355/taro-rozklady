@@ -11,6 +11,7 @@
 - [Юридичні директори](https://olganewlife2355.github.io/taro-rozklady/legal-directors/)
 - [Фінансові директори](https://olganewlife2355.github.io/taro-rozklady/finance-directors/)
 - [Директори з продажу](https://olganewlife2355.github.io/taro-rozklady/sales-directors/)
+- [Директори з маркетингу](https://olganewlife2355.github.io/taro-rozklady/marketing-directors/)
 - [Корпоративні юристи](https://olganewlife2355.github.io/taro-rozklady/lawyers/)
 - [Фінансисти](https://olganewlife2355.github.io/taro-rozklady/finance/)
 - [Логісти](https://olganewlife2355.github.io/taro-rozklady/logistics/)
