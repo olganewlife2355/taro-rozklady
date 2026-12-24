@@ -141,7 +141,7 @@ const door=x=>`<button class="door${x.url?'':' soon'}" data-id="${x.id}"><span c
 house.innerHTML=FLOORS.map(([t,l])=>`<section class="floor"><h2>${t}</h2><div class="doors n${l.length}" style="--n:${l.length>8?5:l.length}">${l.map(door).join('')}</div></section>`).join('')+'<p id="none" hidden>Таких дверцят ще немає. Спробуй інше слово або відчини навмання.</p>';
 const el=id=>house.querySelector(`[data-id="${id}"]`);
 function marks(){ready.forEach(x=>el(x.id).classList.toggle('open',seen.has(x.id)));
- const k=ready.filter(x=>seen.has(x.id)).length;$('cnt').textContent=`Відчинено ${k} з ${ready.length} готових дверцят. Колод у роботі: ${all.length-ready.length}.`;$('shut').hidden=!k}
+ const k=ready.filter(x=>seen.has(x.id)).length;$('cnt').textContent=`Відчинено ${k} з ${ready.length} дверцят.${all.length>ready.length?` Колод у роботі: ${all.length-ready.length}.`:""}`;$('shut').hidden=!k}
 function filter(){const s=$('q').value.trim().toLowerCase();let any=false;
  house.querySelectorAll('.floor').forEach(f=>{let on=false;f.querySelectorAll('.door').forEach(b=>{const x=by(b.dataset.id),m=!s||(x.t.replace(/\u00AD/g,'')+' '+x.k).toLowerCase().includes(s);b.hidden=!m;on||=m});f.hidden=!on;any||=on});$('none').hidden=any}
 $('q').oninput=filter;
