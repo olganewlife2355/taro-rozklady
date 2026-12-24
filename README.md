@@ -31,6 +31,7 @@
 - [Готелі й ресторани](https://olganewlife2355.github.io/taro-rozklady/hospitality/)
 - [Освітяни](https://olganewlife2355.github.io/taro-rozklady/education/)
 - [Айтішники](https://olganewlife2355.github.io/taro-rozklady/it/)
+- [Телеком](https://olganewlife2355.github.io/taro-rozklady/telecom/)
 - [Соло-інтерпренери](https://olganewlife2355.github.io/taro-rozklady/solo/)
 - [Коучі](https://olganewlife2355.github.io/taro-rozklady/coaches/)
 - [Перукарі](https://olganewlife2355.github.io/taro-rozklady/hairdressers/)
