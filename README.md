@@ -29,6 +29,7 @@
 - [User acquisition](https://olganewlife2355.github.io/taro-rozklady/ua/)
 - [Креативні продюсери](https://olganewlife2355.github.io/taro-rozklady/producers/)
 - [Дизайнери](https://olganewlife2355.github.io/taro-rozklady/designers/)
+- [SMM-менеджери](https://olganewlife2355.github.io/taro-rozklady/smm/)
 - [Готелі й ресторани](https://olganewlife2355.github.io/taro-rozklady/hospitality/)
 - [Освітяни](https://olganewlife2355.github.io/taro-rozklady/education/)
 - [Айтішники](https://olganewlife2355.github.io/taro-rozklady/it/)
