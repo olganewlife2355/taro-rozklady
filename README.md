@@ -5,9 +5,11 @@
 Усі колоди на одній мапі: https://olganewlife2355.github.io/taro-rozklady/mapa/
 
 - [Власники компаній](https://olganewlife2355.github.io/taro-rozklady/owners/)
+- [CEO](https://olganewlife2355.github.io/taro-rozklady/ceo/)
 - [Керівники](https://olganewlife2355.github.io/taro-rozklady/managers/)
 - [HR-директори](https://olganewlife2355.github.io/taro-rozklady/hr-directors/)
 - [Юридичні директори](https://olganewlife2355.github.io/taro-rozklady/legal-directors/)
+- [Фінансові директори](https://olganewlife2355.github.io/taro-rozklady/finance-directors/)
 - [Корпоративні юристи](https://olganewlife2355.github.io/taro-rozklady/lawyers/)
 - [Фінансисти](https://olganewlife2355.github.io/taro-rozklady/finance/)
 - [Логісти](https://olganewlife2355.github.io/taro-rozklady/logistics/)
