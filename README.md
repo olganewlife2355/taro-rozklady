@@ -10,6 +10,7 @@
 - [HR-директори](https://olganewlife2355.github.io/taro-rozklady/hr-directors/)
 - [Юридичні директори](https://olganewlife2355.github.io/taro-rozklady/legal-directors/)
 - [Фінансові директори](https://olganewlife2355.github.io/taro-rozklady/finance-directors/)
+- [Директори з продажу](https://olganewlife2355.github.io/taro-rozklady/sales-directors/)
 - [Корпоративні юристи](https://olganewlife2355.github.io/taro-rozklady/lawyers/)
 - [Фінансисти](https://olganewlife2355.github.io/taro-rozklady/finance/)
 - [Логісти](https://olganewlife2355.github.io/taro-rozklady/logistics/)
@@ -34,6 +35,7 @@
 - [Коучі](https://olganewlife2355.github.io/taro-rozklady/coaches/)
 - [Перукарі](https://olganewlife2355.github.io/taro-rozklady/hairdressers/)
 - [Стилісти](https://olganewlife2355.github.io/taro-rozklady/stylists/)
+- [Візажисти](https://olganewlife2355.github.io/taro-rozklady/makeup-artists/)
 - [Мами](https://olganewlife2355.github.io/taro-rozklady/moms/)
 - [Самотні серця](https://olganewlife2355.github.io/taro-rozklady/hearts/)
 
