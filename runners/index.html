@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Розклади Таро для бігунів</title>
+<link rel="canonical" href="https://olganewlife2355.github.io/taro-rozklady/runners/"><link rel="icon" href="icon.png"><meta property="og:type" content="website"><meta property="og:locale" content="uk_UA"><meta property="og:title" content="Розклади Таро для бігунів"><meta property="og:description" content="Веб-апка з розкладами Таро для тих, хто бігає для себе. Людина обирає карту перед пробіжкою, розклад на забіг, на три місяці або на біговий рік, відкриває карти й читає значення та крок. Картинки у стилі футуризму: бігуни з відлунням руху й лініями швидкості, а масті це естафетна паличка, стаканчик води, стрілка траси й медаль."><meta property="og:url" content="https://olganewlife2355.github.io/taro-rozklady/runners/"><meta property="og:image" content="https://olganewlife2355.github.io/taro-rozklady/runners/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Веб-апка з розкладами Таро для тих, хто бігає для себе. Людина обирає карту перед пробіжкою, розклад на забіг, на три місяці або на біговий рік, відкриває карти й читає значення та крок. Картинки у стилі футуризму: бігуни з відлунням руху й лініями швидкості, а масті це естафетна паличка, стаканчик води, стрілка траси й медаль.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;800&family=Sofia+Sans+Extra+Condensed:ital,wght@1,900&display=swap">
+<style>
+:root{color-scheme:light;--n:#1a1640;--t:#ee3f2c;--d:#8e1a2c;--v:#e2f23a;--p:#ffd2a8;--w:#fffaf0;--a:#27b3bd;--b:#2c4be0;--s:max(4vw,18px);--k:7vw}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--w);color:var(--n);font:17px/1.5 "Sofia Sans","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font:italic 900 24px/1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(58px,8.2vw,122px);line-height:.88}h2{font-size:clamp(44px,5.8vw,82px);line-height:.92}h3{font-size:32px}
+p{margin:0}img{display:block;max-width:100%}[hidden]{display:none!important}a{color:inherit;text-underline-offset:4px}
+.in{max-width:1240px;margin:auto}.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.42;max-width:44ch;margin-top:16px}
+button,.btn,input{font:800 18px "Sofia Sans","Segoe UI",sans-serif}
+.btn{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 34px;border:0;background:var(--v);color:var(--n);text-decoration:none;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.btn:hover{background:var(--n);color:var(--v)}.btn:disabled{background:var(--p);color:var(--n);cursor:default}
+.ln{cursor:pointer;min-height:48px;background:none;border:0;color:inherit;padding:8px 2px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;font-weight:600}.ln:hover{text-decoration-thickness:4px}
+:focus-visible{outline:4px solid var(--b);outline-offset:3px}.btn:focus-visible{outline-offset:-7px}
+.row{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:30px}
+/* перший екран: жива хронофотографія бігу */
+header{position:relative;height:clamp(600px,90vh,860px);background:linear-gradient(115deg,#ee3f2c,#ffc233);overflow:hidden;clip-path:polygon(0 0,100% 0,100% calc(100% - var(--k)),0 100%)}
+#go{position:absolute;inset:0;width:100%;height:100%}
+#hi{position:relative;padding:clamp(28px,4.5vw,70px) var(--s);max-width:1340px;margin:auto}
+#hi h1{max-width:8.2ch;color:var(--w)}#hi .lead{max-width:30ch;font-weight:600}
+.pace{display:block;width:min(300px,100%);margin-top:26px;font-weight:600}.pace output{float:right;font-weight:800}
+input[type=range]{appearance:none;-webkit-appearance:none;display:block;width:100%;height:44px;background:none;padding:0;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;background:var(--n)}input[type=range]::-moz-range-track{height:8px;background:var(--n)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:46px;height:30px;margin-top:-11px;background:var(--v);border:4px solid var(--n);transform:skewX(-18deg)}input[type=range]::-moz-range-thumb{width:38px;height:22px;border-radius:0;background:var(--v);border:4px solid var(--n);transform:skewX(-18deg)}
+/* розклад */
+#play{padding:clamp(20px,3vw,40px) var(--s) clamp(60px,7vw,110px)}
+#tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:clamp(36px,5vw,68px)}
+#tabs button{cursor:pointer;min-height:84px;border:0;background:var(--p);color:var(--n);padding:12px 30px;text-align:left;line-height:1.1;clip-path:polygon(18px 0,100% 0,calc(100% - 18px) 100%,0 100%)}
+#tabs b{display:block;font:italic 900 clamp(23px,2.4vw,32px)/1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif}#tabs span{font-size:15px;font-weight:600}
+#tabs button:hover{background:var(--v)}#tabs [aria-pressed=true]{background:var(--n)!important;color:var(--v)}#tabs :focus-visible{outline-offset:-9px;outline-color:var(--t)}
+#table{margin-top:40px;display:grid;gap:clamp(24px,3vw,44px) clamp(18px,2.4vw,32px)}
+.c{cursor:pointer;display:block;padding:0;border:0;background:none;width:100%;transition:translate .2s}
+.c img{width:100%;height:auto;border-radius:10px}
+@media(hover:hover){.c:hover{translate:8px -8px}}
+.c.rv img{rotate:180deg}.c.new{animation:f .5s cubic-bezier(.1,.9,.3,1)}@keyframes f{from{transform:translateX(-90%) skewX(-24deg);opacity:0}}
+.q{font-weight:600;margin-top:4px;color:#5a5378}.txt p+p{margin-top:10px}.txt b,#dg b{font-weight:800}.step{border-left:0;background:var(--v);padding:10px 14px}
+.n4{grid-template-columns:repeat(4,minmax(0,1fr))}.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.n4 .txt,.n3 .txt{margin-top:18px}
+.n1 article,.big{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:center;font-size:20px}.n1 h3,.big h3{font-size:clamp(40px,5vw,64px)}.n1 .txt,.big .txt{max-width:600px}
+.n5{grid-template-columns:repeat(3,minmax(0,1fr))}.n5 .big{grid-column:1/-1;padding-bottom:20px}
+.n5 article:not(.big){display:grid;align-items:start;grid-template-columns:116px minmax(0,1fr);gap:18px;font-size:16px;line-height:1.42}
+#talk{background:var(--t);padding:calc(var(--k) + clamp(40px,5vw,80px)) var(--s);clip-path:polygon(0 var(--k),100% 0,100% calc(100% - var(--k)),0 100%)}#talk h2{color:var(--w)}#talk .lead{font-weight:600;color:var(--n)}
+.own{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+form{display:grid;gap:20px;background:var(--w);padding:clamp(22px,3vw,40px)}
+label{font-weight:600;display:grid;gap:6px}#lead input{min-height:50px;border:2px solid var(--n);border-radius:0;background:#fff;color:var(--n);padding:8px 14px;width:100%;font-weight:400}input::placeholder{color:#6a6485}
+.ok{grid-template-columns:26px minmax(0,1fr);gap:12px;font-weight:400;font-size:16px;line-height:1.4;cursor:pointer}#lead .ok input{width:26px;height:26px;min-height:0;margin:0;accent-color:var(--b)}.note{font-size:15px}
+#deck{padding:clamp(60px,7vw,110px) var(--s) calc(var(--k) + 50px)}
+.fan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}.fan img{width:100%;height:auto;border-radius:8px}.fan img:nth-child(1){margin-top:34%}.fan img:nth-child(2){margin-top:17%}
+footer{background:var(--n);color:var(--w);padding:calc(var(--k) + 40px) var(--s) 60px;clip-path:polygon(0 var(--k),100% 0,100% 100%,0 100%);margin-top:calc(-1*var(--k))}footer .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(30px,6vw,96px)}footer h3{font-size:42px;color:var(--v)}
+footer ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}footer li b{display:block;color:var(--p)}footer h3+p,footer p+p{margin-top:14px}footer :focus-visible{outline-color:var(--v)}
+dialog{border:0;padding:clamp(20px,3vw,40px);background:var(--w);color:var(--n);width:min(860px,94vw);max-height:92dvh;overflow:auto}
+dialog::backdrop{background:#1a1640dd}#dg{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:34px}#dg img{height:auto;border-radius:9px}#dg h2{font-size:clamp(40px,5vw,60px)}#dg p{margin-top:12px}
+@media(max-width:980px){.n5{grid-template-columns:repeat(2,minmax(0,1fr))}.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){header{height:800px}#tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#tabs button{padding:12px 22px}}
+@media(max-width:640px){.own,footer .in{grid-template-columns:minmax(0,1fr)}
+#table.n3,#table.n4,#table.n5{grid-template-columns:minmax(0,1fr)}.n3 article,.n4 article{display:grid;grid-template-columns:134px minmax(0,1fr);gap:18px;align-items:start}.n3 .txt,.n4 .txt{margin:0}
+.n1 article,.big{grid-template-columns:minmax(0,1fr);font-size:18px}.n1 .c,.big .c{max-width:270px}#dg{grid-template-columns:minmax(0,1fr)}#dg img{max-width:200px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><canvas id="go" aria-hidden="true"></canvas><div id="hi"><h1>Розклади Таро для бігунів</h1><p class="lead">Витягни карту перед пробіжкою. Нехай поруч біжить гарна думка.</p>
+<div class="row"><button class="btn" id="start">Витягнути карту</button></div>
+<label class="pace">Темп бігуна <output id="pn" for="pace">Рівний темп</output><input type="range" id="pace" min="0" max="4" step="1" value="2"></label></div></header>
+<main>
+<section id="play"><div class="in"><div id="tabs"></div><h2 id="st"></h2><p class="lead" id="sd"></p>
+<div id="table" aria-live="polite"></div>
+<div class="row"><button class="btn" id="all">Відкрити всі</button><button class="btn" id="totalk">Розібрати на консультації</button><button class="ln" id="again">Розкласти наново</button><button class="ln" id="copy">Скопіювати розклад</button><span id="said" role="status"></span></div></div></section>
+<section id="talk"><div class="in own"><div><h2>Професійний розклад на консультації</h2><p class="lead">Карти показують, куди дивитися. На зустрічі розкладемо твій запит докладно: чого тобі хочеться від бігу, де застрягла мета і який крок зробити далі.</p></div>
+<form id="lead"><label>Як тебе звати?<input id="name" autocomplete="name" required maxlength="80"></label><label>LinkedIn, Telegram або пошта, щось одне<input id="contact" required maxlength="120"></label><label>Чим займаєшся?<input id="job" required maxlength="200" placeholder="Наприклад, вчителюю й бігаю вранці"></label>
+<label class="ok"><input type="checkbox" id="agree" required><span>Надаю згоду на оброблення моїх персональних даних (ім’я, контакт і рід занять), щоб отримати відповідь від Career Producer.</span></label>
+<button class="btn" id="send">Записатися на консультацію</button><p class="note" id="fnote" role="status">Відкриється Telegram із готовим повідомленням, лишиться його надіслати.</p><p class="note">Щоб видалити свої дані, напиши в Telegram <a href="https://t.me/career_producer" target="_blank" rel="noopener">@career_producer</a>.</p></form></div></section>
+<section id="deck"><div class="in own"><div class="fan"><img src="cards/m07.webp" width="560" height="960" alt="Карта «Пейсер»"><img src="cards/c12.webp" width="560" height="960" alt="Карта «Романтик маршрутів»"><img src="cards/back.webp" width="560" height="960" alt="Сорочка колоди"></div><div><h2>Забери колоду собі</h2><p class="lead">78 карт про старти, стежки й тих, хто біжить поруч. Для себе, бігового клубу або подарунка напарникові.</p><div class="row" id="pay"></div></div></div></section>
+</main>
+<footer><div class="in"><div><h3>Що це за карти</h3><p>У колоді 78 карт, стільки ж, як у класичному Таро Вейта: 22 старші аркани і чотири масті по 14 карт. Класична назва підписана на кожній карті.</p><ul id="suits"></ul></div>
+<div><h3>Підписуйся</h3><p><a href="https://t.me/career_producer" target="_blank" rel="noopener">Telegram: Career Producer</a></p><p><a href="https://www.instagram.com/career.monetization/" target="_blank" rel="noopener">Instagram: Career Monetization</a></p><p><a href="../">Колоди для інших професій</a></p><p style="margin-top:30px">Розклади мають суто розважальний характер. Це не медична порада і не план тренувань. Якщо щось болить, пропусти пробіжку й звернися до лікаря.</p></div></div></footer>
+<dialog id="dlg" aria-labelledby="dn"><div id="dg"></div><div class="row"><button class="btn" id="close">Закрити</button></div></dialog>
+<script>
+// Живий бігун: та сама хода, що й на картах. Чим вищий темп, тим довше відлуння.
+{
+const cv=document.getElementById('go'),x=cv.getContext('2d'),pace=document.getElementById('pace'),out=document.getElementById('pn');
+const N='#1a1640',NAMES=['Пауза','Легкий біг','Рівний темп','Прискорення','Фінішний ривок'],SPEED=[0,.95,1.3,1.75,2.3],TRAIL=[3,3,5,8,12];
+const G=[[0,28,18],[.13,6,38],[.35,-30,14],[.5,-20,80],[.66,26,112],[.82,60,92],[.92,48,48],[1,28,18]];
+const leg=p=>{p=(p%1+1)%1;const i=G.findIndex((g,n)=>n&&p<=g[0]);let [a,t,k]=G[i-1],[b,u,m]=G[i],q=(p-a)/(b-a);q=q*q*(3-2*q);t+=(u-t)*q;return [t,t-(k+(m-k)*q)]};
+const dn=(o,r,a)=>[o[0]+r*Math.sin(a*Math.PI/180),o[1]+r*Math.cos(a*Math.PI/180)];
+function cone(a,b,w,v,c,sh){const l=Math.hypot(b[0]-a[0],b[1]-a[1]),n=[-(b[1]-a[1])/l,(b[0]-a[0])/l],e=Math.atan2(n[1],n[0]);
+ x.fillStyle=c;x.beginPath();x.arc(...a,w/2,e,e+Math.PI);x.arc(...b,v/2,e+Math.PI,e+2*Math.PI);x.fill();
+ if(sh){const s=n[0]>0?1:-1;x.fillStyle=N+'3d';x.beginPath();x.moveTo(...a);x.lineTo(a[0]+n[0]*w/2*s,a[1]+n[1]*w/2*s);x.lineTo(b[0]+n[0]*v/2*s,b[1]+n[1]*v/2*s);x.lineTo(...b);x.fill()}}
+function runner(p,m){const C=c=>m||c,s=!m,H=[0,-10*Math.sin(4*Math.PI*p)],S=dn(H,128,167),a=leg(p),b=leg(p+.5),K='#b8683f';
+ const L=([t,q])=>{const k=dn(H,104,t),f=dn(k,112,q);cone(k,f,34,17,C(K),s);cone(H,k,52,34,C(K),s);cone(H,dn(H,66,t),56,50,C(N),0);const A=q+(Math.abs(q)<50?90:72);cone(dn(f,-8,A),dn(f,44,A),30,18,C('#e2f23a'),0);if(s){const u=dn(dn(f,-14,A),16,A-90),v=dn(dn(f,50,A),13,A-90);x.strokeStyle='#fffaf0';x.lineWidth=7;x.lineCap='round';x.beginPath();x.moveTo(...u);x.lineTo(...v);x.stroke()}};
+ const R=t=>{const u=t*.95-14,o=dn(S,-12,167),e=dn(o,74,u),w=dn(e,70,u+95);cone(e,w,22,15,C(K),s);cone(o,e,30,22,C(K),s);cone(o,dn(o,34,u),36,31,C('#2c4be0'),s)};
+ R(a[0]);L(b);L(a);cone(dn(S,-14,167),dn(S,32,165),24,20,C(K),0);cone(dn(S,-32,167),dn(H,-4,167),72,52,C('#2c4be0'),s);
+ const h=dn(S,66,167);x.save();x.translate(...h);x.rotate(.09);x.fillStyle=C(K);x.beginPath();x.ellipse(0,0,27,33,0,0,7);x.lineTo(37,5);x.lineTo(24,12);x.fill();
+ x.fillStyle=C(N);x.fill(new Path2D('M-24,8Q-40,-42 4,-42Q32,-40 28,-14Q8,-26 -4,-10Q-10,-2 -14,6ZM-24,-22Q-58,-42 -112,-12Q-86,-14 -92,14Q-60,-10 -22,-4Z'));x.restore();R(b[0])}
+let ph=.33,run=0,W=0,Hh=0,k=1,off=0,last=0,seen=true;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const lines=[...Array(34)].map((_,i)=>[Math.abs(Math.sin(i*91.7)),Math.abs(Math.sin(i*37.3+1)),Math.abs(Math.sin(i*13.1+2))]);
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;Hh=r.height;cv.width=W*d;cv.height=Hh*d;k=d;draw()}
+function draw(){const v=+pace.value,small=W<760,z=small?(W<500?.62:.86):Math.min(1.5,Hh/560,W/900),gx=small?W*(W<500?.6:.72):W*.74,gy=small?Hh-78:Hh-W*.045-40;
+ x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,Hh);
+ for(let i=0;i<22;i++){const a=i*Math.PI/11+.1,cx=W*.98,cy=Hh*.18,R=W*1.5;x.fillStyle='#ffd2a83d';x.beginPath();x.moveTo(cx,cy);x.quadraticCurveTo(cx+R*.5*Math.cos(a-.3),cy+R*.5*Math.sin(a-.3),cx+R*Math.cos(a),cy+R*Math.sin(a));x.lineTo(cx+R*Math.cos(a+.16),cy+R*Math.sin(a+.16));x.quadraticCurveTo(cx+R*.5*Math.cos(a-.14),cy+R*.5*Math.sin(a-.14),cx,cy);x.fill()}
+ x.transform(1,-.07,0,1,0,.07*gx);x.fillStyle='#8e1a2c';x.fillRect(-9,gy-18*z,W+20,Hh);x.fillStyle='#fffaf0';[10,38,84].forEach((y,i)=>x.fillRect(-9,gy+y*z,W+20,(3+i*3)*z));
+ x.fillStyle='#fffaf0';for(const [a,b,c] of lines){const w=(60+c*170)*(.4+v*.5),X=((a*(W+500)-off*(.6+c))%(W+500)+W+500)%(W+500)-300;x.globalAlpha=(.25+c*.5)*(small?1:Math.min(1,Math.max(.12,(X-W*.2)/(W*.35))));const y=gy-40-b*Hh*(small?.42:.75);x.beginPath();x.moveTo(X+w,y);x.lineTo(X,y-1-c*3);x.lineTo(X,y+1+c*3);x.fill()}
+ x.globalAlpha=1;const n=TRAIL[v];x.save();x.translate(gx,gy-206*z);x.scale(z,z);
+ for(let i=n;i>0;i--){x.save();x.translate(-i*(small?22:30+v*4),0);x.globalAlpha=.55*(1-(i-.5)/(n+1));runner(ph-i*.055,'#fffaf0');x.restore()}
+ x.globalAlpha=1;runner(ph,0);x.restore()}
+function tick(t){const d=Math.min(.05,(t-last)/1e3);last=t;const v=SPEED[pace.value];ph=(ph+d*v)%1;off+=d*v*330;draw();run=seen&&v?requestAnimationFrame(tick):0}
+const wake=()=>{if(!run&&seen&&+pace.value&&!(calm&&!pace.dataset.u)){last=performance.now();run=requestAnimationFrame(tick)}};
+pace.oninput=()=>{pace.dataset.u=1;out.textContent=NAMES[pace.value];draw();wake()};
+const ro=new ResizeObserver(size);ro.observe(cv);const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;wake()});io.observe(cv);
+if(calm){pace.value=0;out.textContent=NAMES[0]}
+wake();
+}
+</script>
+<script>
+const CFG={
+ "id": "runners",
+ "title": "Розклади Таро для бігунів",
+ "links": {
+  "telegram": "career_producer",
+  "instagram": "career.monetization",
+  "mono": "",
+  "price": ""
+ },
+ "major": "Старший аркан: тема велика, вона стосується всього твого бігу.",
+ "suits": {
+  "w": {
+   "name": "Жезли, естафетна паличка",
+   "lens": "порив, старти, азарт"
+  },
+  "c": {
+   "name": "Кубки, стаканчик води",
+   "lens": "настрій, друзі, відпочинок"
+  },
+  "s": {
+   "name": "Мечі, стрілка траси",
+   "lens": "рішення, цілі, думки в дорозі"
+  },
+  "p": {
+   "name": "Пентаклі, медаль",
+   "lens": "звичка, час, результат"
+  }
+ },
+ "quarters": [
+  "Берегти тепло й бігати для настрою.",
+  "Вийти назустріч весні й новим стежкам.",
+  "Шукати тінь, ранки та гарну компанію.",
+  "Озирнутися на сезон і подякувати йому."
+ ],
+ "spreads": [
+  {
+   "id": "day",
+   "tab": "Перед пробіжкою",
+   "count": "1 карта",
+   "title": "Карта на пробіжку",
+   "text": "Зашнуруй кросівки, видихни й відкрий карту.",
+   "pos": [
+    [
+     "З чим вибігати сьогодні",
+     "Яка думка побіжить поруч?"
+    ]
+   ]
+  },
+  {
+   "id": "race",
+   "tab": "Забіг",
+   "count": "4 карти",
+   "title": "Розклад на забіг",
+   "text": "Згадай старт, який уже позначено в календарі, або той, про який мрієш. Торкнися карти, щоб її відкрити.",
+   "pos": [
+    [
+     "Старт",
+     "З яким настроєм виходити на лінію?"
+    ],
+    [
+     "Дистанція",
+     "Що триматиме рівновагу в дорозі?"
+    ],
+    [
+     "Підйом",
+     "Що може вибити з ритму?"
+    ],
+    [
+     "Фініш",
+     "Що ти забереш із собою, крім медалі?"
+    ]
+   ]
+  },
+  {
+   "id": "quarter",
+   "tab": "Три місяці",
+   "count": "3 карти",
+   "title": "Розклад на три місяці",
+   "text": "По карті на кожен місяць: від першого кола до приводу пишатися.",
+   "months": 3,
+   "pos": [
+    "З чого почати?",
+    "Що втримати?",
+    "Чому радіти?"
+   ]
+  },
+  {
+   "id": "year",
+   "tab": "Біговий рік",
+   "count": "13 карт",
+   "title": "Твій рік на бігу",
+   "text": "Одна карта задає ритм року, а далі по карті на кожен місяць.",
+   "months": 12,
+   "year": true,
+   "lead": [
+    "Карта року",
+    "Головна тема наступних дванадцяти місяців."
+   ]
+  }
+ ]
+};
+const CARDS=[
+{"id": "m00", "name": "Перша пробіжка", "classic": "Дурень · The Fool", "up": "Кросівки ще чисті, маршрут ще невідомий, а ноги вже смикаються. Вибігай, решту з’ясуєш дорогою.", "rev": "Перша пробіжка починається вже третій понеділок поспіль.", "do": "Вийди сьогодні на коротке коло без жодної мети."},
+{"id": "m01", "name": "Усе вже є", "classic": "Маг · The Magician", "up": "Паличка, стаканчик, стрілка й медаль на столі. Бракувало тільки тебе.", "rev": "Куплено годинник, окуляри, пояс і ще один пояс. Пробіжки в кошику не було.", "do": "Збери все для наступного бігу в одну купку ще звечора."},
+{"id": "m02", "name": "Внутрішній ритм", "classic": "Верховна Жриця · The High Priestess", "up": "Годинник мовчить, а ти й так знаєш, який це темп. Слухай кроки, вони не брешуть.", "rev": "Дослухаєшся до кроків, а чутно сусідський перфоратор.", "do": "Пробіжи легке коло, не дивлячись на годинник."},
+{"id": "m03", "name": "Парк у цвіту", "classic": "Імператриця · The Empress", "up": "Дерева шумлять, стежка м’яка, і бігти хочеться просто так. Сьогодні біг про радість, а не про цифри.", "rev": "Кожен кущ треба сфотографувати. Дистанція бігова, темп екскурсійний.", "do": "Обери для бігу найгарніший маршрут поблизу."},
+{"id": "m04", "name": "План тренувань", "classic": "Імператор · The Emperor", "up": "Понеділок, середа, субота, і все на своєму місці. На такому фундаменті сезон стоятиме міцно.", "rev": "План роздруковано, заламіновано й повішено на холодильник. Далі він не побіг.", "do": "Познач у календарі дні для бігу на цей тиждень."},
+{"id": "m05", "name": "Тренер знає", "classic": "Ієрофант · The Hierophant", "up": "Хтось уже пробіг цю дорогу й готовий показати, де повернути. Спитай, так ближче.", "rev": "Порад зібрано сорок, і тридцять дев’ять сперечаються між собою.", "do": "Постав одне запитання людині, яка бігає довше за тебе."},
+{"id": "m06", "name": "Біг удвох", "classic": "Закохані · The Lovers", "up": "Кроки самі підлаштувалися, розмова тече, кілометри зникають. Гарна компанія, бережи її.", "rev": "Одному хочеться швидше, другому морозива. Морозиво перемагає.", "do": "Запроси когось на спільну пробіжку без поспіху."},
+{"id": "m07", "name": "Пейсер", "classic": "Колісниця · The Chariot", "up": "Прапорець над головою, група позаду, темп рівний, мов нитка. Веди, за тобою добре бігти.", "rev": "Пейсер помчав по особистий рекорд. Група махає вслід.", "do": "Пробіжи одне коло в рівному темпі від початку до кінця."},
+{"id": "m08", "name": "Приборканий лев", "classic": "Сила · Strength", "up": "Він хоче рвонути з першого метра, а ти кладеш руку на гриву, і далі ви біжите поруч. Спокій сильніший за ривок.", "rev": "Лев утік уперед. Знайдеться за рогом, він там лежить.", "do": "Почни наступну пробіжку повільніше, ніж хочеться."},
+{"id": "m09", "name": "Світанкове коло", "classic": "Відлюдник · The Hermit", "up": "Місто ще спить, ліхтарик світить на три кроки вперед, і цього досить. На самоті думки біжать рівніше.", "rev": "О п’ятій ранку привітався лише двірник. Тепер ви друзі.", "do": "Побудь одну пробіжку без музики."},
+{"id": "m10", "name": "Коло стадіону", "classic": "Колесо Фортуни · Wheel of Fortune", "up": "Учора ноги були дерев’яні, сьогодні летять. Коло замикається, і починається нове.", "rev": "Кіл набігло сім. Або дев’ять, залежно від того, хто рахував.", "do": "Згадай, як тобі бігалося рік тому, і порівняй."},
+{"id": "m11", "name": "Чистий час", "classic": "Справедливість · Justice", "up": "Скільки вкладено, стільки й на табло, без знижок і доплат. Глянь на цифру спокійно, вона чесна.", "rev": "Годинник нарахував зайвих двісті метрів. Ти, звісно, віриш годиннику.", "do": "Порівняй свій результат лише зі своїм минулим."},
+{"id": "m12", "name": "День без бігу", "classic": "Повішений · The Hanged Man", "up": "Світ догори дриґом, і це навіть мило. Відпочинок теж стоїть у плані.", "rev": "Відпочинок триває другу годину, а очі весь час на дверях.", "do": "Віддай один день повному відпочинку, без докорів."},
+{"id": "m13", "name": "Старі кросівки", "classic": "Смерть · Death", "up": "Вони оббігали з тобою пів міста й чесно стерлися. Подякуй і відпусти, попереду нова пара.", "rev": "«Ще на дачу згодяться». На дачі вже шість пар.", "do": "Попрощайся з однією звичкою, яка давно стерлася."},
+{"id": "m14", "name": "Розмовний темп", "classic": "Поміркованість · Temperance", "up": "Ні швидко, ні повільно, саме так, щоб вистачало подиху на жарт. У цій золотій середині бігати найприємніше.", "rev": "Подиху вистачає тільки на «ага».", "do": "Біжи так, щоб можна було говорити цілими реченнями."},
+{"id": "m15", "name": "Полон цифр", "classic": "Диявол · The Devil", "up": "Темп, каденс, місце в таблиці, і ланцюжок дедалі коротший. Придивися, замочок відкритий.", "rev": "Годинник розрядився на півдорозі. З’ясувалося, що пробіжка все одно була.", "do": "Сховай на один біг усі цифри."},
+{"id": "m16", "name": "Стіна", "classic": "Вежа · The Tower", "up": "Ноги раптом стали чужими, і гарний план розсипався. Можна спинитися, видихнути й скласти новий, коротший.", "rev": "Стіна виявилася парканом, а поруч хвіртка.", "do": "Придумай запасний план на важкий день."},
+{"id": "m17", "name": "Нічна прохолода", "classic": "Зірка · The Star", "up": "Спека відступила, повітря солодке, над дорогою одна ясна зірка. Сили повертаються тихо.", "rev": "Бажання загадано на зірку. То був ліхтарик велосипедиста.", "do": "Назви одну мрію, заради якої бігаєш."},
+{"id": "m18", "name": "Незнайома стежка", "classic": "Місяць · The Moon", "up": "У сутінках кожен кущ схожий на собаку, а собака на кущ. Не поспішай і тримайся того, що видно.", "rev": "Заблукати вдалося на два кілометри. Зате який краєвид.", "do": "Перевір маршрут на мапі ще до виходу."},
+{"id": "m19", "name": "Друге дихання", "classic": "Сонце · The Sun", "up": "Сонце сміється, крок легкий, і усмішка сама лізе до вух. Заради таких хвилин усе й починалося.", "rev": "Друге дихання відкрилося вже вдома, біля холодильника.", "do": "Запиши цю легкість одним реченням, щоб не забути."},
+{"id": "m20", "name": "Сигнал до старту", "classic": "Суд · Judgement", "up": "Оголосили твою хвилю, і всередині все підхопилося. Час вийти з натовпу на лінію.", "rev": "Старт дали, а ти ще в черзі до синьої кабінки.", "do": "Глянь на календар стартів і познач той, що кличе."},
+{"id": "m21", "name": "Фінішна арка", "classic": "Світ · The World", "up": "Стрічка на грудях, а гучномовець вигукує твоє ім’я майже правильно. Коло пройдено, потішся ним сповна.", "rev": "Після арки ще двісті метрів до камери схову. Найдовші за весь день.", "do": "Відсвяткуй завершене, перш ніж шукати новий старт."},
+{"id": "w01", "name": "Паличка в руці", "classic": "Туз Жезлів · Ace of Wands", "up": "Щойно передали, ще тепла від чужої долоні. Твій відрізок починається зараз.", "rev": "Паличка впала й покотилася. Нічого, далеко не втече.", "do": "Почни сьогодні те, що чекало на слушний настрій."},
+{"id": "w02", "name": "Два старти", "classic": "Двійка Жезлів · Two of Wands", "up": "Один поруч із домом, другий аж за морем. Подивись на обидва з висоти й обери серцем.", "rev": "Оплачено обидва. Вони того самого дня.", "do": "Порівняй два забіги за одним: куди більше тягне."},
+{"id": "w03", "name": "Видно обрій", "classic": "Трійка Жезлів · Three of Wands", "up": "Заявку надіслано, дорога лежить аж до краю неба. Лишається бігти назустріч.", "rev": "Чекаєш на підтвердження й оновлюєш пошту на кожному світлофорі.", "do": "Порахуй, скільки тижнів до твого старту."},
+{"id": "w04", "name": "Містечко старту", "classic": "Четвірка Жезлів · Four of Wands", "up": "Намети, музика, номери на грудях, і всі трохи схвильовані. Ти серед своїх.", "rev": "Приїхали за дві години. Шпильки для номера лишилися вдома.", "do": "Приїдь на забіг раніше й просто роззирнися."},
+{"id": "w05", "name": "Тиснява на старті", "classic": "П’ятірка Жезлів · Five of Wands", "up": "П’ятеро женуться за одним метром асфальту. Дай натовпу витягнутися, місця вистачить усім.", "rev": "Уже ніхто не штовхається, тепер усі вибачаються хором.", "do": "Стань на старті поруч із тими, хто біжить як ти."},
+{"id": "w06", "name": "Коло пошани", "classic": "Шістка Жезлів · Six of Wands", "up": "Тебе вітають, і паличка з вінком здіймається вгору. Помахай у відповідь, це справді тобі.", "rev": "Плескали тому, хто біг позаду в костюмі банана.", "do": "Розкажи про свою перемогу хоч одній людині."},
+{"id": "w07", "name": "Своя висота", "classic": "Сімка Жезлів · Seven of Wands", "up": "Усі знизу, ти згори, і цей пагорб узято чесно. Стій на своєму.", "rev": "Сперечаєшся з пагорбом. Пагорб мовчить і виграє.", "do": "Захисти час для бігу від однієї зайвої справи."},
+{"id": "w08", "name": "Вітер у спину", "classic": "Вісімка Жезлів · Eight of Wands", "up": "Вісім паличок летять над дорогою, і все раптом виходить саме. Лови цю легкість.", "rev": "Вітер був у спину рівно до повороту.", "do": "Зроби сьогодні швидко те, що довго відкладалося."},
+{"id": "w09", "name": "Майже на місці", "classic": "Дев’ятка Жезлів · Nine of Wands", "up": "Позаду вісім відрізків, лишився один. Перепочинь і виріши без поспіху, чи бігти його сьогодні.", "rev": "Озираєшся, чи хтось наздоганяє. Наздоганяє пакет.", "do": "Спитай себе чесно, скільки сил лишилося, і лиши трохи про запас."},
+{"id": "w10", "name": "Забагато планів", "classic": "Десятка Жезлів · Ten of Wands", "up": "Два плани, три виклики й клуб на додачу. За оберемком не видно дороги.", "rev": "Половину лишено на узбіччі, і бігти раптом смішно легко.", "do": "Викресли з бігового тижня одну зайву річ."},
+{"id": "w11", "name": "Яскраві шнурки", "classic": "Паж Жезлів · Page of Wands", "up": "Очі горять, питань сто, хочеться розповісти всім. Бережи цей вогник, він заразливий.", "rev": "Про біг прочитано все. Вибігти заважає наступна стаття.", "do": "Спробуй маршрут, якого ще не знаєш."},
+{"id": "w12", "name": "Гаряча голова", "classic": "Лицар Жезлів · Knight of Wands", "up": "Зі старту як із рогатки, аж пил стовпом. Енергії море, бракує тільки гальм.", "rev": "Перший кілометр був чудовий. Про решту він не розповідає.", "do": "Пробіжи першу половину спокійніше за другу."},
+{"id": "w13", "name": "Душа клубу", "classic": "Королева Жезлів · Queen of Wands", "up": "Знає всіх на ім’я, сміється на підйомі й тягне за собою пів міста. Біля неї тепло бігти.", "rev": "Зібрала всіх на ранкову пробіжку. Проспала.", "do": "Підбадьор когось, хто тільки починає."},
+{"id": "w14", "name": "Капітан естафети", "classic": "Король Жезлів · King of Wands", "up": "Бачить увесь маршрут наперед і знає, кому віддати останній відрізок. За таким біжать охоче.", "rev": "Роздає темп усім навколо, навіть голубам.", "do": "Візьми на себе одну справу своєї команди."},
+{"id": "c01", "name": "Перший ковток", "classic": "Туз Кубків · Ace of Cups", "up": "Холодна вода, тепле сонце, і більше нічого не треба. Настрій налито по вінця.", "rev": "Половина в роті, половина на номері.", "do": "Почни пробіжку з чогось приємного."},
+{"id": "c02", "name": "Напарники", "classic": "Двійка Кубків · Two of Cups", "up": "Двоє, один ритм і стаканчик навпіл. Так легко буває нечасто.", "rev": "Обоє чемно чекають, хто перший запропонує йти пішки.", "do": "Подякуй людині, з якою тобі добре бігати."},
+{"id": "c03", "name": "Після фінішу", "classic": "Трійка Кубків · Three of Cups", "up": "Троє сміються над тим самим підйомом, який щойно кляли. Заради цього й бігають гуртом.", "rev": "Пробіжка тривала пів години, сніданок після неї три.", "do": "Поклич друзів на сніданок після бігу."},
+{"id": "c04", "name": "Не біжиться", "classic": "Четвірка Кубків · Four of Cups", "up": "Простягають воду, музику, компанію, а душа дивиться вбік. Буває, не змушуй її.", "rev": "Вийшли просто подихати й самі не помітили, як побігли.", "do": "Заміни один біг на прогулянку."},
+{"id": "c05", "name": "Схід із дистанції", "classic": "П’ятірка Кубків · Five of Cups", "up": "Шкода того, що розлилося. Озирнися: два стаканчики стоять повні, і стартів буде ще багато.", "rev": "Сльози висохли, волонтерська футболка теж личить.", "do": "Запиши, що в цьому забігу все-таки вдалося."},
+{"id": "c06", "name": "Наввипередки", "classic": "Шістка Кубків · Six of Cups", "up": "Колись мчали до того дерева й не питали про темп. Дерево досі стоїть.", "rev": "Тебе обігнала дитина в капцях. Навіть не захекалася.", "do": "Побігай кілька хвилин як у дитинстві, просто граючись."},
+{"id": "c07", "name": "Сім мрій", "classic": "Сімка Кубків · Seven of Cups", "up": "Море, гори, пустеля, велике місто, і все хочеться цього року. Помрій, а тоді обери одне.", "rev": "Шпалери з марафоном уже на екрані, кросівок ще немає.", "do": "Обери один старт мрії й дізнайся про нього більше."},
+{"id": "c08", "name": "Інша стежка", "classic": "Вісімка Кубків · Eight of Cups", "up": "Стаканчики стоять рівненько, а стежка кличе вбік. Можна піти від того, що вже не тішить.", "rev": "Біг покинуто назавжди. До суботи.", "do": "Спробуй те, чого ще не було: парк, стадіон або лісову стежку."},
+{"id": "c09", "name": "Вечір чемпіонів", "classic": "Дев’ятка Кубків · Nine of Cups", "up": "Ноги на подушці, чай поруч, усмішка до вух. Доводити вже нічого не треба.", "rev": "Усе прекрасно, тільки диван не відпускає.", "do": "Влаштуй собі приємний вечір після бігу."},
+{"id": "c10", "name": "Група підтримки", "classic": "Десятка Кубків · Ten of Cups", "up": "Плакат із помилкою, дзвіночки, діти, бабуся. Твого часу ніхто не знає, і всі щасливі.", "rev": "Родина вболівала від душі. На сусідній вулиці.", "do": "Скажи близьким, де саме тебе виглядати."},
+{"id": "c11", "name": "Дивна забаганка", "classic": "Паж Кубків · Page of Cups", "up": "Зі стаканчика визирнула рибка й кличе бігати під теплим дощем. А чом би й ні.", "rev": "Рибка радить бігти в костюмі омара. Подумай до ранку.", "do": "Додай до пробіжки щось кумедне."},
+{"id": "c12", "name": "Романтик маршрутів", "classic": "Лицар Кубків · Knight of Cups", "up": "Біжить не за часом, а за краєвидом, і щоразу знаходить новий місток. Рушай слідом.", "rev": "Маршрут мав бути у формі серця. На мапі картопля.", "do": "Проклади маршрут через місце, яке любиш."},
+{"id": "c13", "name": "Добра волонтерка", "classic": "Королева Кубків · Queen of Cups", "up": "Простягає воду так, ніби чекала саме на тебе. Від такої доброти крок легшає.", "rev": "Напоїла всіх, свій стаканчик десь забула.", "do": "Прийми допомогу або запропонуй її."},
+{"id": "c14", "name": "Рівне дихання", "classic": "Король Кубків · King of Cups", "up": "Довкола хвилі, хтось прискорюється, хтось бурчить, а в тебе штиль. Тримайся цього берега.", "rev": "Обличчя незворушне. Шнурок розв’язався ще на старті.", "do": "Знайди слово, яке повертає спокій, і візьми його на пробіжку."},
+{"id": "s01", "name": "Ясна ціль", "classic": "Туз Мечів · Ace of Swords", "up": "Одна стрілка, один напрямок, і зайві думки відпали. Тепер видно, куди бігти.", "rev": "Стрілка показує прямо. Прямо стоїть паркан.", "do": "Опиши свою ціль на сезон одним реченням."},
+{"id": "s02", "name": "Роздоріжжя", "classic": "Двійка Мечів · Two of Swords", "up": "П’ять кілометрів чи десять? Стрілки схрещено, очі заплющено. Розплющ і згадай, чого хотілося насправді.", "rev": "Стоїш тут так довго, що перехожі вже питають у тебе дорогу.", "do": "Обери ту дистанцію, яка радує, а не лякає."},
+{"id": "s03", "name": "Невдалий старт", "classic": "Трійка Мечів · Three of Swords", "up": "Готуватися довелося довго, а вийшло не так. Побудь із цим сумом, він показує, що для тебе важливе.", "rev": "Серце загоїлося, реєстрацію на наступний рік відкрито.", "do": "Розкажи про невдачу тому, хто вміє слухати."},
+{"id": "s04", "name": "Тиха година", "classic": "Четвірка Мечів · Four of Swords", "up": "Лягай, стрілки повисять на стіні. Нікуди бігти теж напрямок.", "rev": "Тіло лежить, голова робить розминку.", "do": "Лягай сьогодні трохи раніше, ніж звично."},
+{"id": "s05", "name": "Чуже місце", "classic": "П’ятірка Мечів · Five of Swords", "up": "Когось обійдено на останньому метрі, а порадіти нема з ким. Подумай, з ким насправді змагаєшся.", "rev": "Суперник, як з’ясувалося, просто біг на автобус.", "do": "Потисни руку тому, хто фінішував поруч."},
+{"id": "s06", "name": "Інша набережна", "classic": "Шістка Мечів · Six of Swords", "up": "Старі маршрути лишилися на тому боці, попереду рівна вода. Тут теж є де бігати на світанку.", "rev": "Переїзд удався. Кросівки в одній із тридцяти коробок.", "do": "Знайди одне нове місце для бігу."},
+{"id": "s07", "name": "Зрізаний кут", "classic": "Сімка Мечів · Seven of Swords", "up": "Через газон ближче на сорок метрів, і ніхто не бачить. Крім тебе.", "rev": "Зрізаний кут вивів у глухий. Справедливо.", "do": "Запиши пробіжку такою, якою вона була."},
+{"id": "s08", "name": "Коло відмовок", "classic": "Вісімка Мечів · Eight of Swords", "up": "Дощ, втома, не та футболка, і вже наче не вийти. Придивися, котрі причини справжні, а котрі ні.", "rev": "Відмовки скінчилися. Лишилася футболка, і вона суха.", "do": "Розділи свої причини на справжні й вигадані."},
+{"id": "s09", "name": "Ніч перед стартом", "classic": "Дев’ятка Мечів · Nine of Swords", "up": "Будильник перевірено тричі, номер приколото, а сон не йде. Так буває майже з усіма.", "rev": "Наснився забіг у піжамі. Зате швидкий.", "do": "Збери речі звечора, а тривожні думки залиш на папері."},
+{"id": "s10", "name": "Крапка", "classic": "Десятка Мечів · Ten of Swords", "up": "Десять стрілок, і всі вказали на тебе. На сьогодні досить, лягай, а над обрієм уже світає.", "rev": "Лежиш на траві й раптом помічаєш, які гарні хмари.", "do": "Закрий цей день і не суди за ним про весь сезон."},
+{"id": "s11", "name": "Розвідка траси", "classic": "Паж Мечів · Page of Swords", "up": "Кожен поворот роздивилися, кожен підйом у нотатках. Цікавість береже сили.", "rev": "Траса вивчена напам’ять. Торішня.", "do": "Роздивися мапу свого наступного забігу."},
+{"id": "s12", "name": "Шалений темп", "classic": "Лицар Мечів · Knight of Swords", "up": "Мчить крізь вітер, аж стрілка гнеться. Гарно, тільки глянь, чи в той бік.", "rev": "Рекорд швидкості. Не в той бік.", "do": "Перевір напрямок, перш ніж додавати ходу."},
+{"id": "s13", "name": "Без прикрас", "classic": "Королева Мечів · Queen of Swords", "up": "Каже прямо: цей план не для цього місяця. Прикро, зате корисно.", "rev": "Сказала правду навіть гучномовцю. Він замовк.", "do": "Прибери з плану одну нереальну ціль."},
+{"id": "s14", "name": "Стратег дистанції", "classic": "Король Мечів · King of Swords", "up": "Поділив дорогу на відрізки, і вона перестала лякати. Голова тут біжить попереду ніг.", "rev": "Має таблицю для розминки й таблицю для таблиць.", "do": "Поділи велику ціль на три відрізки."},
+{"id": "p01", "name": "Перша медаль", "classic": "Туз Пентаклів · Ace of Pentacles", "up": "Маленька, бляшана і найдорожча у світі. Щось справжнє вже лежить на долоні.", "rev": "Такі дали всім. Твоя все одно особлива.", "do": "Знайди вдома місце для своєї нагороди."},
+{"id": "p02", "name": "Біг і решта життя", "classic": "Двійка Пентаклів · Two of Pentacles", "up": "Робота в одній руці, кросівки в другій, і ти ще й пританцьовуєш. Усе тримається на легкості.", "rev": "Дзвониш із пробіжки, вибігаєш із дзвінка.", "do": "Знайди в тижні одне вікно, яке належить бігу."},
+{"id": "p03", "name": "Міцна команда", "classic": "Трійка Пентаклів · Three of Pentacles", "up": "Хтось знає маршрути, хтось вправи, хтось пече пиріг. Разом споруда стоїть рівно.", "rev": "Троє складають план, біжить четвертий.", "do": "Попроси допомоги в того, хто вміє краще."},
+{"id": "p04", "name": "Мої кілометри", "classic": "Четвірка Пентаклів · Four of Pentacles", "up": "Полічено, складено, притиснуто до грудей. Можна й відпустити, вони не зникнуть.", "rev": "Три кола навколо паркінгу, аби вийшло рівне число.", "do": "Закінчи пробіжку на некруглому числі."},
+{"id": "p05", "name": "Тепле вікно", "classic": "П’ятірка Пентаклів · Five of Pentacles", "up": "Сніг за комір, вітер в обличчя, а у вікні клубу світло. Зайди, там раді й без рекордів.", "rev": "Зимова форма обійшлася дорожче за саму зиму.", "do": "Перенеси один холодний біг туди, де тепло."},
+{"id": "p06", "name": "Щедрі руки", "classic": "Шістка Пентаклів · Six of Pentacles", "up": "Порада, зайва пара рукавичок, добре слово, усе це легко передати далі. Терези самі вирівняються.", "rev": "Порад роздано багато. Ніхто не просив.", "do": "Віддай комусь бігову річ, яка тобі вже не потрібна."},
+{"id": "p07", "name": "Тихий ріст", "classic": "Сімка Пентаклів · Seven of Pentacles", "up": "Цифри стоять, а коріння росте. Обіпрись на лопату, урожай не смикають за бадилля.", "rev": "Щодня викопуєш, щоб перевірити, чи росте.", "do": "Дай своєму плану час і нічого в ньому не міняй."},
+{"id": "p08", "name": "Звичайний вівторок", "classic": "Вісімка Пентаклів · Eight of Pentacles", "up": "Те саме коло, той самий краєвид, і ще одна медаль на верстаті. Із таких вівторків складається сезон.", "rev": "Вівторок такий звичайний, що виявився середою.", "do": "Вийди на маленьку пробіжку без жодного приводу."},
+{"id": "p09", "name": "У своєму темпі", "classic": "Дев’ятка Пентаклів · Nine of Pentacles", "up": "Сад, тиша, легкий крок, і нікого не треба наздоганяти. Ця розкіш зароблена.", "rev": "На самоті так добре, що від клубу вже ховаєшся в кущах.", "do": "Пробіжи улюблене коло без мети й без компанії."},
+{"id": "p10", "name": "Біг у спадок", "classic": "Десятка Пентаклів · Ten of Pentacles", "up": "Дідусь, онука, пес і стара медаль на стіні. Те, що почалося з одного кола, стало родинним.", "rev": "Уся рідня вийшла на забіг. Фотографуватися.", "do": "Поклич когось із рідних на пробіжку або прогулянку."},
+{"id": "p11", "name": "Щоденник бігу", "classic": "Паж Пентаклів · Page of Pentacles", "up": "Кожне коло записано старанно, з погодою і настроєм. З малих рядків виросте велика історія.", "rev": "Щоденник гарний, у тканинній обкладинці. Порожній.", "do": "Запиши про останню пробіжку три слова."},
+{"id": "p12", "name": "Надійний крок", "classic": "Лицар Пентаклів · Knight of Pentacles", "up": "Не поспішає, не метушиться, і чомусь завжди на місці вчасно. Поруч із таким спокійно.", "rev": "Біжить так рівно, що за ним звіряють годинники. Скрізь понеділок.", "do": "Повтори торішній гарний маршрут, нічого не вигадуючи."},
+{"id": "p13", "name": "Сухі шкарпетки", "classic": "Королева Пентаклів · Queen of Pentacles", "up": "Рушник, суп, тепло, і все вчасно. Вона знає, що половина бігу минає вдома.", "rev": "Подбала про всіх, а власні кросівки досі мокрі.", "do": "Приготуй собі одну приємну річ на після бігу."},
+{"id": "p14", "name": "Стіна медалей", "classic": "Король Пентаклів · King of Pentacles", "up": "Сезон за сезоном, грона дозрілі, усмішка без поспіху. Є чим пишатися.", "rev": "Медалей стільки, що полиця фінішувала перша.", "do": "Переглянь старі фото чи записи й згадай найкращий день."}
+];
+</script>
+<script>
+// Спільна механіка розкладів. Аудиторія, тексти й посилання приходять у CFG, карти в CARDS.
+{
+const $=i=>document.getElementById(i),by=Object.fromEntries(CARDS.map(c=>[c.id,c]));
+const MON=['Січень','Лютий','Березень','Квітень','Травень','Червень','Липень','Серпень','Вересень','Жовтень','Листопад','Грудень'];
+const img=id=>`cards/${id}.webp`,KEY='taro-'+CFG.id+'-1',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=e=>e.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});
+let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+st.d??={};if(!CFG.spreads.some(s=>s.id===st.tab))st.tab=CFG.spreads[0].id;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+function shuffled(){const a=CARDS.map(c=>c.id);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const spread=()=>CFG.spreads.find(s=>s.id===st.tab);
+// Перший місяць: поточний, а з 16 числа вже наступний.
+function months(n){const t=new Date,s=t.getMonth()+(t.getDate()>15?1:0);return [...Array(n)].map((_,i)=>{const d=new Date(t.getFullYear(),s+i,1);return [d.getMonth(),d.getFullYear()]})}
+function deal(){const s=spread(),a=shuffled(),y=s.lead&&a.find(i=>i[0]==='m'),n=s.months||s.pos.length;
+ const ids=(y?[y]:[]).concat(a.filter(i=>i!==y).slice(0,n));
+ return st.d[s.id]={c:ids.map(i=>[i,Math.random()<.3?1:0]),open:[],m:s.months?months(s.months):0}}
+const cur=()=>st.d[st.tab]??deal();
+const mean=(c,r)=>r?c.rev:c.up,suit=c=>c.id[0]==='m'?CFG.major:`${CFG.suits[c.id[0]].name}: ${CFG.suits[c.id[0]].lens}.`;
+function slots(){const s=spread(),d=cur(),k=s.lead?1:0;return d.c.map((x,i)=>{
+ if(k&&!i)return {x,i,t:s.lead[0],q:s.lead[1],lead:1};
+ if(d.m){const [m,y]=d.m[i-k];return {x,i,t:MON[m]+(y!==d.m[0][1]?' '+y:''),q:s.year?CFG.quarters[Math.floor(m/3)]:s.pos[i-k]}}
+ return {x,i,t:s.pos[i][0],q:s.pos[i][1]}})}
+function draw(fresh=-1){const s=spread(),d=cur(),T=$('table');
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===s.id));
+ $('st').textContent=s.title;$('sd').textContent=s.text;T.className='n'+Math.min(d.c.length,5)+(s.lead?' led':'');
+ T.innerHTML=slots().map(({x,i,t,q,lead})=>{const c=by[x[0]],o=d.open.includes(i),r=x[1];
+  return `<article class="${lead?'big':''}"><button class="c ${o&&r?'rv':''} ${o&&(i===fresh||fresh===99)?'new':''}" data-i="${i}" aria-label="${o?'Роздивитися карту '+c.name:'Відкрити карту: '+t}"><img src="${img(o?c.id:'back')}" width="560" height="960" alt="${o?c.name+(r?', перевернута':''):'Сорочка карти'}"></button><div class="txt"><h3>${t}</h3><p class="q">${q}</p>${o?`<p><b>${c.name}${r?' (перевернута)':''}.</b> ${mean(c,r)}</p><p class="step"><b>Крок:</b> ${c.do}</p>`:''}</div></article>`}).join('').replace(/([?!])\.<\/b>/g,'$1</b>');
+ $('all').hidden=d.open.length===d.c.length;$('copy').hidden=!d.open.length;$('totalk').hidden=d.open.length<d.c.length;$('said').textContent=''}
+$('tabs').innerHTML=CFG.spreads.map(s=>`<button data-t="${s.id}"><b>${s.tab}</b><span>${s.count}</span></button>`).join('');
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){st.tab=b.dataset.t;cur();save();draw()}};
+$('table').onclick=e=>{const b=e.target.closest('.c');if(!b)return;const i=+b.dataset.i,d=cur();
+ if(d.open.includes(i))return show(...d.c[i]);
+ d.open.push(i);save();draw(i);$('table').children[i].querySelector('.c').focus({preventScroll:true})};
+$('all').onclick=()=>{const d=cur();d.open=d.c.map((_,i)=>i);save();draw(99)};
+$('again').onclick=()=>{deal();save();draw();go($('play'))};
+$('start').onclick=()=>go($('play'));
+$('totalk').onclick=()=>go($('talk'));
+function show(id,r){const c=by[id];$('dg').innerHTML=`<img src="${img(id)}" width="560" height="960" alt=""><div><h2 id="dn">${c.name}</h2><p>${c.classic}</p><p><b>${r?'Перевернута':'Пряма'}, як у твоєму розкладі.</b> ${mean(c,r)}</p><p><b>${r?'Пряма':'Перевернута'}.</b> ${mean(c,1-r)}</p><p>${suit(c)}</p><p><b>Крок:</b> ${c.do}</p></div>`;$('dlg').showModal();$('dlg').scrollTop=0}
+$('close').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+const text=()=>{const d=cur();return [CFG.title,spread().title,...slots().filter(s=>d.open.includes(s.i)).map(({x,t})=>`${t}: ${by[x[0]].name}${x[1]?' (перевернута)':''}`)].join('\n')};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('said').textContent='Скопійовано'}catch{$('said').textContent='Не вдалося скопіювати'}};
+// Заявка нічого не зберігає: відкриває Telegram з готовим повідомленням.
+$('lead').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim();
+ const m=['Хочу професійний розклад на консультації.','Ім’я: '+v('name'),'Контакт: '+v('contact'),'Чим займаюся: '+v('job'),'Надаю згоду на оброблення моїх персональних даних.'];
+ if(cur().open.length)m.push('',text());
+ const a=document.createElement('a');a.href=`https://t.me/${CFG.links.telegram}?text=`+encodeURIComponent(m.join('\n'));a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove();
+ const l=a.cloneNode();l.textContent='натисни сюди';$('fnote').replaceChildren('Лишилося надіслати повідомлення в Telegram. Якщо він не відкрився, ',l,'.')};
+$('pay').innerHTML=CFG.links.mono?`<a class="btn" target="_blank" rel="noopener" href="${CFG.links.mono}">Забрати колоду${CFG.links.price?', '+CFG.links.price:''}</a>`:'<button class="btn" disabled>Забрати колоду</button><span>Оплата відкриється незабаром.</span>';
+$('suits').innerHTML=Object.values(CFG.suits).map(s=>`<li><b>${s.name}</b> ${s.lens}</li>`).join('');
+draw();
+}
+</script>
+<script type="module">const h=self.claude?.hot,I=['name','contact','job'],$=i=>document.getElementById(i);addEventListener('input',()=>h?.snapshot(()=>Object.fromEntries(I.map(i=>[i,$(i).value]))),true);h?.ready(d=>I.forEach(i=>{if(d?.[i]&&!$(i).value)$(i).value=d[i]}))</script>
+</body></html>

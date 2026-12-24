@@ -1,0 +1,324 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Розклади Таро для user acquisition</title>
+<link rel="canonical" href="https://olganewlife2355.github.io/taro-rozklady/ua/"><link rel="icon" href="icon.png"><meta property="og:type" content="website"><meta property="og:locale" content="uk_UA"><meta property="og:title" content="Розклади Таро для user acquisition"><meta property="og:description" content="Веб-апка з розкладами Таро для фахівців із user acquisition мобільних застосунків. Людина обирає карту дня, розклад на кампанію, на три місяці або на робочий рік, відкриває карти й читає значення та крок. Кожна карта схожа на екран піксельної аркади, а масті це джойстик, зілля, меч і кристал."><meta property="og:url" content="https://olganewlife2355.github.io/taro-rozklady/ua/"><meta property="og:image" content="https://olganewlife2355.github.io/taro-rozklady/ua/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Веб-апка з розкладами Таро для фахівців із user acquisition мобільних застосунків. Людина обирає карту дня, розклад на кампанію, на три місяці або на робочий рік, відкриває карти й читає значення та крок. Кожна карта схожа на екран піксельної аркади, а масті це джойстик, зілля, меч і кристал.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Play:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--i:#241a2e;--w:#fffdf2;--r:#d42f35;--o:#ff8f3f;--y:#ffd23f;--t:#27b7ae;--s:#58bdf5;--p:#ff7fb0;--c:#4a1840;
+--px:polygon(0 6px,6px 6px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 6px) calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 6px),0 calc(100% - 6px))}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--w);color:var(--i);font:18px/1.55 Play,Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3,#tabs b,.btn{font-family:"Press Start 2P","Courier New",monospace;font-weight:400}
+h1,h2,h3{line-height:1.35;margin:0;text-wrap:balance}
+h1{font-size:clamp(27px,3.3vw,46px)}h2{font-size:clamp(23px,2.7vw,36px)}h3{font-size:18px}
+p{margin:0}img{display:block;max-width:100%;image-rendering:pixelated}[hidden]{display:none!important}a{color:inherit;text-underline-offset:4px}
+section,footer{padding:clamp(56px,6vw,92px) max(5vw,18px)}
+.in{max-width:1160px;margin:auto}.lead{font-size:20px;max-width:46ch;margin-top:16px}
+button,input{font:400 18px Play,Verdana,sans-serif}
+.btn{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:60px;padding:14px 24px 18px;border:0;font-size:14px;line-height:1.5;background:var(--r);color:#fff;text-decoration:none;clip-path:var(--px);box-shadow:inset 0 -6px #92182b,inset 0 5px #ff7a70}
+.btn:hover{background:#b9222c}.btn:active{padding:18px 24px 14px;box-shadow:inset 0 6px #92182b}
+.btn:disabled{background:#d9cfdc;color:var(--i);box-shadow:inset 0 -6px #a998b0;cursor:default;padding:14px 24px 18px}
+.ln{cursor:pointer;min-height:48px;background:none;border:0;color:inherit;padding:8px 4px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+:focus-visible{outline:4px solid var(--i);outline-offset:3px}
+.btn:focus-visible{outline:0;background:var(--i)}
+#deck .btn:focus-visible{background:var(--t)}footer :focus-visible{outline-color:var(--y)}
+.row{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:28px}
+header{background:#a35a34 url(hero.webp) 50% 100%/cover no-repeat;image-rendering:pixelated;height:min(52.08vw,860px);padding:clamp(30px,3.6vw,60px) max(5vw,18px)}
+header h1{max-width:13ch}header .lead{max-width:30ch;font-weight:700}header .row{margin-top:22px}
+/* вибір рівня */
+#play{background:linear-gradient(var(--i) 6px,var(--w) 0)}
+#tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:52px}
+#tabs button{cursor:pointer;min-height:96px;border:0;background:var(--b);color:var(--i);padding:18px;text-align:left;clip-path:var(--px);box-shadow:inset 0 -6px #241a2e40,inset 0 5px #ffffff80}
+#tabs button:nth-child(1){--b:var(--o)}#tabs button:nth-child(2){--b:var(--t)}#tabs button:nth-child(3){--b:var(--s)}#tabs button:nth-child(4){--b:var(--p)}
+#tabs b,#tabs span{display:block}#tabs b{font-size:15px;line-height:1.4}#tabs span{font-size:16px;margin-top:6px}
+#tabs [aria-pressed=true]{background:var(--i);color:var(--y);box-shadow:none}
+#tabs :focus-visible{outline:0;text-decoration:underline;text-decoration-thickness:3px}
+#table{margin-top:36px;display:grid;gap:clamp(22px,3vw,38px)}
+.c{cursor:pointer;display:block;padding:0;border:0;background:none;width:100%}
+.c img,.fan img,#dg img,.pic{height:auto;outline:4px solid var(--i);outline-offset:-1px}.c img{width:100%}
+.c:focus-visible{outline:4px solid var(--r);outline-offset:7px}
+@media(hover:hover){.c:hover{translate:0 -8px}}
+.c.rv img{rotate:180deg}.c.new{animation:f .4s steps(5)}@keyframes f{from{transform:scaleX(0)}}
+.q{color:#a01f3c;font-weight:700;margin-top:8px}.txt p+p{margin-top:10px}
+.n4{grid-template-columns:repeat(4,minmax(0,1fr))}.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.n4 .txt,.n3 .txt{margin-top:22px}
+.n1 article,.big{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,5vw,64px);align-items:center;font-size:20px}.n1 h3,.big h3{font-size:clamp(22px,2.6vw,32px)}
+.n5{grid-template-columns:repeat(3,minmax(0,1fr))}.n5 .big{grid-column:1/-1;padding-bottom:16px}
+.n5 article:not(.big){display:grid;grid-template-columns:112px minmax(0,1fr);gap:18px;align-items:start;font-size:17px;line-height:1.45}.n5 article:not(.big) h3{font-size:15px}.n5 article:not(.big) img{outline-width:3px}
+/* звірики чекають біля форми */
+#talk{background:var(--o);padding-top:0}
+.parade{display:flex;gap:0;height:96px;overflow:hidden;justify-content:center;background:var(--w);border-bottom:6px solid var(--i);margin:0 calc(-1*max(5vw,18px)) clamp(48px,5vw,80px);align-items:flex-end}
+.parade i{flex:none;width:96px;height:96px;margin-bottom:-6px;background:url(crits.webp) calc(var(--n)*-96px) 0/576px 96px;image-rendering:pixelated;animation:h 1.2s steps(1) calc(var(--n)*-.37s) infinite}
+@keyframes h{0%{translate:0 0}50%{translate:0 -12px}62%{translate:0 0}}
+.own{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,6vw,80px);align-items:center}
+.pic{width:min(220px,60%);margin-top:32px}
+form{display:grid;gap:20px;background:var(--w);padding:clamp(24px,3.4vw,44px);clip-path:var(--px)}label{font-weight:700;display:grid;gap:6px}
+input{min-height:52px;border:4px solid var(--i);border-radius:0;background:#fff;color:var(--i);padding:8px 12px;width:100%}input::placeholder{color:#6d6078;opacity:1}
+form :focus-visible{outline:4px solid var(--t);outline-offset:0}
+.ok{grid-template-columns:28px minmax(0,1fr);gap:12px;font-weight:400;font-size:17px;line-height:1.45;cursor:pointer}.ok input{width:28px;height:28px;min-height:0;margin:0;accent-color:var(--i)}.note{font-size:16px}
+#deck{background:var(--c);color:var(--w)}
+.fan{display:flex;justify-content:center;gap:4%}
+.fan img{width:31%}.fan img:nth-child(2){translate:0 -28px}
+footer{background:var(--i);color:var(--w)}footer .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(26px,5vw,70px)}
+footer ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}footer b{color:var(--y)}footer li b{display:block}footer h3+p,footer p+p{margin-top:14px}
+dialog{border:6px solid var(--i);padding:clamp(20px,3vw,34px);background:var(--w);color:var(--i);width:min(840px,94vw);max-height:92dvh;overflow:auto}
+dialog::backdrop{background:#241a2ee0}#dg{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:30px}#dg h2{font-size:clamp(20px,2.4vw,28px)}#dg p{margin-top:12px}
+@media(max-width:1000px){header{height:auto;--h:max(62vw,330px);background:#2aa9d8 url(hero.webp) 74% 100%/auto var(--h) no-repeat;padding-bottom:calc(var(--h)*.86)}header h1{max-width:none}
+.n5{grid-template-columns:repeat(2,minmax(0,1fr))}.n4,#tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.own,footer .in{grid-template-columns:minmax(0,1fr)}.pic{display:none}
+#tabs{gap:10px}#tabs button{padding:14px}#tabs b{font-size:12px}h3{font-size:16px}
+#table.n3,#table.n4,#table.n5{grid-template-columns:minmax(0,1fr)}.n3 article,.n4 article{display:grid;grid-template-columns:134px minmax(0,1fr);gap:18px;align-items:start}.n3 .txt,.n4 .txt{margin:0}
+.n1 article,.big{grid-template-columns:minmax(0,1fr)}.n1 .c,.big .c{max-width:260px;margin:auto}#dg{grid-template-columns:minmax(0,1fr)}#dg img{max-width:190px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="in"><h1>Розклади Таро для user acquisition</h1><p class="lead">Коли рівень не проходиться або потрібна творча перерва, витягни карту.</p><div class="row"><button class="btn" id="start">Витягнути карту</button></div></div></header>
+<main>
+<section id="play"><div class="in"><div id="tabs"></div><h2 id="st"></h2><p class="lead" id="sd"></p>
+<div id="table" aria-live="polite"></div>
+<div class="row"><button class="btn" id="all">Відкрити всі</button><button class="btn" id="totalk">Розібрати на консультації</button><button class="ln" id="again">Розкласти наново</button><button class="ln" id="copy">Скопіювати розклад</button><span id="said" role="status"></span></div></div></section>
+<section id="talk"><div class="parade" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i></div><div class="in own"><div><h2>Професійний розклад на консультації</h2><p class="lead">Карти показують, куди дивитися. На зустрічі розберемо твій запит докладно: на якому рівні ти зараз, що не дає пройти далі й куди зробити наступний крок.</p><img class="pic" src="cards/m17.webp" width="560" height="960" alt="Карта «Точка збереження»"></div>
+<form id="lead"><label>Як тебе звати?<input id="name" autocomplete="name" required maxlength="80"></label><label>LinkedIn, Telegram або пошта, щось одне<input id="contact" required maxlength="120"></label><label>Чим займаєшся?<input id="job" required maxlength="200" placeholder="Наприклад, залучаю людей у застосунок"></label>
+<label class="ok"><input type="checkbox" id="agree" required><span>Надаю згоду на оброблення моїх персональних даних (ім’я, контакт і рід занять), щоб отримати відповідь від Career Producer.</span></label>
+<button class="btn" id="send">Записатися на консультацію</button><p class="note" id="fnote" role="status">Відкриється Telegram із готовим повідомленням, лишиться його надіслати.</p><p class="note">Щоб видалити свої дані, напиши в Telegram <a href="https://t.me/career_producer" target="_blank" rel="noopener">@career_producer</a>.</p></form></div></section>
+<section id="deck"><div class="in own"><div class="fan"><img src="cards/p04.webp" width="560" height="960" alt="Карта «Дракон-ощадник»"><img src="cards/back.webp" width="560" height="960" alt="Сорочка колоди"><img src="cards/m08.webp" width="560" height="960" alt="Карта «Приручений бос»"></div><div><h2>Забери колоду собі</h2><p class="lead">78 карт, і кожна наче екран старої аркади. Джойстик кличе в нові канали, зілля зігріває людей, меч розрубує сумніви, а кристал нагадує про цінність. Для робочого столу або подарунка тому, хто приводить людей у застосунки.</p><div class="row" id="pay"></div></div></div></section>
+</main>
+<footer><div class="in"><div><h3>Що це за карти</h3><p>У колоді 78 карт, стільки ж, як у класичному Таро Вейта: 22 старші аркани і чотири масті по 14 карт. Класична назва підписана на кожній карті.</p><ul id="suits"></ul></div>
+<div><h3>Підписуйся</h3><p><a href="https://t.me/career_producer" target="_blank" rel="noopener">Telegram: Career Producer</a></p><p><a href="https://www.instagram.com/career.monetization/" target="_blank" rel="noopener">Instagram: Career Monetization</a></p><p><a href="../">Колоди для інших професій</a></p><p style="margin-top:26px">Розклади мають суто розважальний характер. Це нагода усміхнутися і подумати про роботу, а не фінансова, юридична чи кар’єрна порада.</p></div></div></footer>
+<dialog id="dlg" aria-labelledby="dn"><div id="dg"></div><div class="row"><button class="btn" id="close">Закрити</button></div></dialog>
+<script>
+const CFG={
+ "id": "ua",
+ "title": "Розклади Таро для user acquisition",
+ "links": {
+  "telegram": "career_producer",
+  "instagram": "career.monetization",
+  "mono": "",
+  "price": ""
+ },
+ "major": "Старший аркан: тема велика, вона стосується всієї гри, а не одного рівня.",
+ "suits": {
+  "w": {
+   "name": "Жезли, джойстик",
+   "lens": "канали, нові країни, запуски"
+  },
+  "c": {
+   "name": "Кубки, зілля",
+   "lens": "перші враження, повернення, радість людей"
+  },
+  "s": {
+   "name": "Мечі, піксельний меч",
+   "lens": "вимірювання, перевірки, рішення"
+  },
+  "p": {
+   "name": "Пентаклі, кристал",
+   "lens": "ставки, ліміти, цінність людини для продукту"
+  }
+ },
+ "quarters": [
+  "Нові канали й країни: пробувати малими кроками.",
+  "Дивитися, хто лишився з тими, хто прийшов узимку.",
+  "Літній спокій: лагодити перші екрани й звіти.",
+  "Дорогий сезон: берегти найкращі джерела і себе."
+ ],
+ "spreads": [
+  {
+   "id": "day",
+   "tab": "Карта дня",
+   "count": "1 карта",
+   "title": "Карта дня",
+   "text": "Згадай, що сьогодні крутиться в голові, і відкрий карту.",
+   "pos": [
+    [
+     "Підказка на сьогодні",
+     "На що звернути увагу, перш ніж тиснути «Старт»?"
+    ]
+   ]
+  },
+  {
+   "id": "campaign",
+   "tab": "Кампанія",
+   "count": "4 карти",
+   "title": "Розклад на кампанію",
+   "text": "Подумай про кампанію, яка зараз у роботі. Торкнися карти, щоб її відкрити.",
+   "pos": [
+    [
+     "Канал",
+     "Який канал просить уваги?"
+    ],
+    [
+     "Люди",
+     "Хто приходить і чому лишається?"
+    ],
+    [
+     "Туман",
+     "Якій цифрі не варто вірити одразу?"
+    ],
+    [
+     "Наступна хвиля",
+     "Звідки прийде приріст?"
+    ]
+   ]
+  },
+  {
+   "id": "quarter",
+   "tab": "Три місяці",
+   "count": "3 карти",
+   "title": "Розклад на три місяці",
+   "text": "Три рівні поспіль, по карті на кожен місяць.",
+   "months": 3,
+   "pos": [
+    "Що спробувати?",
+    "Що підсилити?",
+    "Що забрати з собою далі?"
+   ]
+  },
+  {
+   "id": "year",
+   "tab": "Робочий рік",
+   "count": "13 карт",
+   "title": "Твій рік у залученні",
+   "text": "Одна карта задає тему року, а далі по карті на кожен місяць.",
+   "months": 12,
+   "year": true,
+   "lead": [
+    "Карта року",
+    "Головна тема наступних дванадцяти місяців."
+   ]
+  }
+ ]
+};
+const CARDS=[
+{"id": "m00", "name": "Новий гравець", "classic": "Дурень · The Fool", "up": "Наплічник легкий, карта світу ще порожня. Натискай «Старт», а правила зрозумієш дорогою.", "rev": "Стрибок гарний, а платформи під ним ще ніхто не намалював.", "do": "Поясни одним реченням, для кого цей застосунок, і лише тоді йди далі."},
+{"id": "m01", "name": "Майстер каналів", "classic": "Маг · The Magician", "up": "Джойстик, зілля, меч і кристал уже в тебе. Усе, що треба для цього рівня, лежить на столі.", "rev": "Кнопки натискаються всі разом, а герой стоїть на місці.", "do": "Обери один канал і одну ціль для нього на цей тиждень."},
+{"id": "m02", "name": "Прихований рівень", "classic": "Верховна Жриця · The High Priestess", "up": "Частина людей пройшла повз твої датчики й нічого про себе не сказала. Вони справжні, просто тихі.", "rev": "Порожню клітинку у звіті прийнято за нуль.", "do": "Познач у звіті, чого ти не бачиш, замість того щоб це вгадувати."},
+{"id": "m03", "name": "Органічний сад", "classic": "Імператриця · The Empress", "up": "Люди приходять самі, бо тут добре. Поливай те, що росте без реклами.", "rev": "Реклама квітне, а сад за парканом ніхто не полив.", "do": "Поглянь, звідки цього місяця прийшли люди без реклами."},
+{"id": "m04", "name": "Твердий план", "classic": "Імператор · The Emperor", "up": "Трон, мапа і чітке «ні» зайвому. На твій план можна спертися всій команді.", "rev": "План висічено в камені, а гра тим часом оновилася.", "do": "Назви одне число, яке план має дати до кінця місяця."},
+{"id": "m05", "name": "Мудрий наставник", "classic": "Ієрофант · The Hierophant", "up": "Старий із книгою вже проходив цей рівень тричі. Спитай, перш ніж наступити на шипи.", "rev": "Порада чудова, але для гри десятирічної давнини.", "do": "Попроси досвідчену людину переглянути твоє налаштування."},
+{"id": "m06", "name": "Той самий канал", "classic": "Закохані · The Lovers", "up": "Канал і продукт знайшли одне одного. Люди приходять саме ті, і всім від цього тепло.", "rev": "Серце обрало модний канал, а твої люди сидять в іншому.", "do": "Порівняй, з якого джерела люди лишаються найдовше."},
+{"id": "m07", "name": "Турборежим", "classic": "Колісниця · The Chariot", "up": "Траса вільна, турбо заряджене, кермо слухається. Саме час прискоритися.", "rev": "Швидкість шалена, а куди поворот, не знає ніхто.", "do": "Додай ходу найсильнішій кампанії і познач, коли зупинишся."},
+{"id": "m08", "name": "Приручений бос", "classic": "Сила · Strength", "up": "Величезне страховисько муркоче, бо з ним поводяться спокійно. Алгоритм теж любить ласку й рівний ритм.", "rev": "Смикаєш боса за хвіст щогодини, а потім дивуєшся, що гарчить.", "do": "Один день не змінюй ставок, лише спостерігай."},
+{"id": "m09", "name": "Тихий рівень", "classic": "Відлюдник · The Hermit", "up": "Ні музики, ні ворогів, тільки ліхтар і твої думки. Відповідь десь поруч із цим вогником.", "rev": "Печера затишна, але команда вже третій тиждень гукає тебе нагору.", "do": "Перечитай на самоті старі нотатки до кампаній і випиши одну думку."},
+{"id": "m10", "name": "Колесо бонусів", "classic": "Колесо Фортуни · Wheel of Fortune", "up": "Крутнулося, і сьогодні щастить тобі. Сезони, ціни й моди рухаються, а ти вчишся ловити мить.", "rev": "Випав порожній сектор. Колесо не має на тебе зла, крутнеться знову.", "do": "Познач у календарі, коли твій сезон починається і коли згасає."},
+{"id": "m11", "name": "Чесний приріст", "classic": "Справедливість · Justice", "up": "Два однакові світи, реклама лише в одному. Різниця між ними і є правдою.", "rev": "Собі зараховано й тих, хто прийшов би й так.", "do": "Сплануй перевірку на одному місті чи країні без реклами."},
+{"id": "m12", "name": "99 відсотків", "classic": "Повішений · The Hanged Man", "up": "Смужка майже повна і нікуди не поспішає. Повиси разом із нею: догори дриґом видно те, чого не помічаєш на бігу.", "rev": "Оновлюєш сторінку щохвилини, а магазин застосунків цього не бачить.", "do": "Поки чекаєш на перевірку, допиши те, до чого не доходили руки."},
+{"id": "m13", "name": "Гру завершено", "classic": "Смерть · Death", "up": "Цей рівень пройдено до кінця, і кісточки кланяються глядачам. На екрані вже світиться «Нова гра».", "rev": "Монетки скінчилися, а ти досі тиснеш «Продовжити».", "do": "Обери одне джерело, яке давно не дає людей, і попрощайся з ним."},
+{"id": "m14", "name": "Алхімія джерел", "classic": "Поміркованість · Temperance", "up": "Краплина звідси, краплина звідти, і зілля світиться рівно. Різні джерела сильніші разом.", "rev": "Намішано всього потроху, і тепер ніхто не знає, що саме діє.", "do": "Запиши частку кожного джерела й зміни лише одну."},
+{"id": "m15", "name": "Скриня-пастка", "classic": "Диявол · The Devil", "up": "Блищить, підморгує, обіцяє гору встановлень за дрібні гроші. А в скрині, між іншим, зуби.", "rev": "Кришка прочинилася, зуби видно. Можна просто відійти.", "do": "Перевір, що роблять люди з найдешевшого джерела на другий день."},
+{"id": "m16", "name": "Велике оновлення", "classic": "Вежа · The Tower", "up": "Платформа змінила правила, і вежа посипалася на пікселі. З них можна скласти щось міцніше.", "rev": "Перші цеглинки вже падають, ще є час винести найцінніше.", "do": "Збережи копію важливих звітів і налаштувань просто сьогодні."},
+{"id": "m17", "name": "Точка збереження", "classic": "Зірка · The Star", "up": "Найтяжче позаду. Зірка сяє, усе записано, і можна видихнути.", "rev": "Точка поруч, а ти біжиш повз, бо ніколи.", "do": "Запиши три речі, які вже працюють, щоб до них повернутися."},
+{"id": "m18", "name": "Рівень привидів", "classic": "Місяць · The Moon", "up": "Встановлення є, а людей не видно. Не бійся темряви, просто посвіти ближче.", "rev": "Світає, і половина привидів виявилася простирадлами на мотузці.", "do": "Познач, які цифри у звіті виміряні, а які змодельовані."},
+{"id": "m19", "name": "Бонусний рівень", "classic": "Сонце · The Sun", "up": "Сонце, фрукти й жодного ворога. Збирай усе, ти на це заслуговуєш!", "rev": "Навколо самі подарунки, а ти шукаєш, де сховали боса.", "do": "Похвали себе й команду за щось дуже конкретне."},
+{"id": "m20", "name": "Друге життя", "classic": "Суд · Judgement", "up": "Сурма кличе, і ті, хто давно заснув, підводяться. Старих друзів теж можна покликати до гри.", "rev": "Кличеш усіх тими самими словами, від яких вони й пішли.", "do": "Напиши одне тепле повідомлення для тих, хто давно не заходив."},
+{"id": "m21", "name": "Глобальний реліз", "classic": "Світ · The World", "up": "Уся планета в твоєму меню, і кожен острівець уже світиться. Подивися, який шлях ти пройшов!", "rev": "Лишився один острівець, а титри вже пішли.", "do": "Доведи до кінця останню дрібницю і лише тоді починай нову гру."},
+{"id": "w01", "name": "Новий канал", "classic": "Туз Жезлів · Ace of Wands", "up": "Джойстик теплий, іскра вже стрибає. Там, де ще ніхто не грав, може бути твій рівень.", "rev": "Вогник є, а кабель досі в коробці.", "do": "Відкрий кабінет нового каналу й налаштуй там бодай щось одне."},
+{"id": "w02", "name": "Вибір країни", "classic": "Двійка Жезлів · Two of Wands", "up": "Дві країни блимають на мапі, і обидві чекають. Обери ту, чию мову вже розумієш.", "rev": "Курсор стрибає між островами, а човен стоїть.", "do": "Випиши по три факти про обидві країни й обери одну."},
+{"id": "w03", "name": "Перша хвиля", "classic": "Трійка Жезлів · Three of Wands", "up": "На обрії видно перших людей, і вони пливуть до тебе. Приготуй причал.", "rev": "Хвиля забарилася. Море велике, дай їй час.", "do": "Пройди шлях нової людини від реклами до першого екрана."},
+{"id": "w04", "name": "М’який запуск", "classic": "Четвірка Жезлів · Four of Wands", "up": "Маленька країна, маленьке свято, усе спрацювало. Тепер видно, що кликати можна й інших.", "rev": "Гірлянду повісили, а запросити гостей забули.", "do": "Випиши, що варто перенести з першої країни в наступну."},
+{"id": "w05", "name": "П’ятеро на слот", "classic": "П’ятірка Жезлів · Five of Wands", "up": "Одне рекламне місце, п’ятеро охочих і багато галасу. Трохи запеклої гри нікому не шкодить.", "rev": "Усі втомилися штовхатися, і місце раптом вільне.", "do": "Знайди годину або місце, де суперників менше."},
+{"id": "w06", "name": "У добірці стору", "classic": "Шістка Жезлів · Six of Wands", "up": "Твій застосунок на п’єдесталі, і його видно звідусіль. Кланяйся, це твій вихід.", "rev": "П’єдестал порожній, а промова вже готова.", "do": "Зроби знімок екрана на згадку й подякуй тим, хто допоміг."},
+{"id": "w07", "name": "Вершина пошуку", "classic": "Сімка Жезлів · Seven of Wands", "up": "Ти нагорі, і всі це помітили. Тримай висоту: звідси тебе знаходять першим.", "rev": "Відбиваєшся від усіх одразу, навіть від тих, хто прийшов привітати.", "do": "Перевір, за якими словами тебе знаходять у сторі."},
+{"id": "w08", "name": "Вісім ракет", "classic": "Вісімка Жезлів · Eight of Wands", "up": "Усе злетіло водночас, і небо в кольорових смугах. Не махай руками, просто наведи приціл.", "rev": "Ракети летять красиво, тільки в різні боки.", "do": "Перевір, чи кожне посилання веде туди, куди обіцяє."},
+{"id": "w09", "name": "Останнє життя", "classic": "Дев’ятка Жезлів · Nine of Wands", "up": "Пластир на носі, одне сердечко вгорі екрана, а ти стоїш. Ще трохи, і рівень твій.", "rev": "Оборона триває, хоча вороги давно пішли обідати.", "do": "Перенеси одну нетермінову справу на наступний тиждень."},
+{"id": "w10", "name": "Забагато вікон", "classic": "Десятка Жезлів · Ten of Wands", "up": "Кабінети, таблиці, чати, і все це в тебе на голові. Герой сильний, але вікна можна закривати.", "rev": "Половину вікон закрито, і раптом видно дорогу.", "do": "Закрий усі вкладки, до яких не повертаєшся третій день."},
+{"id": "w11", "name": "Розвідниця каналів", "classic": "Паж Жезлів · Page of Wands", "up": "Перша знаходить потаємний хід і вже гукає всіх туди. Цікавість веде краще за карту.", "rev": "Відкрила двадцять дверей і в жодні не зайшла.", "do": "Дослідь один незнайомий майданчик за пів години."},
+{"id": "w12", "name": "Гонщик запусків", "classic": "Лицар Жезлів · Knight of Wands", "up": "Щойно світлофор кліпнув, а він уже за поворотом. З такою вдачею нудно не буває.", "rev": "Фінішував першим, тільки не на тій трасі.", "do": "Перед запуском порахуй до десяти й перевір країну."},
+{"id": "w13", "name": "Полум’яна чемпіонка", "classic": "Королева Жезлів · Queen of Wands", "up": "Входить, і зала вмикається. Коло неї кожен хоче зіграти ще раунд.", "rev": "Сяє всім навколо, а сама грає на останній паличці заряду.", "do": "Поділися з командою однією перемогою і тим, як вона вийшла."},
+{"id": "w14", "name": "Капітан експансії", "classic": "Король Жезлів · King of Wands", "up": "Бачить не рівень, а всю мапу. За ним пливуть, бо знають куди.", "rev": "Прапор уже на новому острові, а команда ще шукає весла.", "do": "Намалюй мапу країн на пів року і покажи її команді."},
+{"id": "c01", "name": "Перше відкриття", "classic": "Туз Кубків · Ace of Cups", "up": "Застосунок відкрито, зілля переливається через край. Хтось уперше каже тобі «привіт».", "rev": "Встановлено, забуто, лежить у теці «Різне».", "do": "Зроби перший екран добрішим хоча б на одне слово."},
+{"id": "c02", "name": "Двоє в грі", "classic": "Двійка Кубків · Two of Cups", "up": "Друг привів друга, і тепер вони грають разом. Найкраща реклама та, що живе між людьми.", "rev": "Запрошення надіслано, а кнопка «Приєднатися» не працює.", "do": "Пройди шлях запрошення сам або сама, з чужого телефона."},
+{"id": "c03", "name": "Разом веселіше", "classic": "Трійка Кубків · Three of Cups", "up": "Три пляшечки цокаються, усі сміються. Радість множиться, коли є з ким її ділити.", "rev": "Святкуєте так гучно, що нові гості соромляться зайти.", "do": "Збери команду на п’ятнадцять хвилин добрих новин."},
+{"id": "c04", "name": "Вимкнений дзвіночок", "classic": "Четвірка Кубків · Four of Cups", "up": "Дзвіночок дзеленчить, а герой і вухом не веде. Мабуть, його кликали надто часто.", "rev": "Одне доречне слово, і вухо таки повернулося.", "do": "Прибери одне сповіщення, яке й тобі набридло б."},
+{"id": "c05", "name": "Видалений застосунок", "classic": "П’ятірка Кубків · Five of Cups", "up": "Три пляшечки розбилися, і це справді прикро. Дві цілі стоять просто за спиною.", "rev": "Скельця прибрано, і видно, де саме спіткнулися.", "do": "Подивися, на якому екрані люди прощаються найчастіше."},
+{"id": "c06", "name": "Гра з дитинства", "classic": "Шістка Кубків · Six of Cups", "up": "Стара приставка вмикається з першого разу, і знову пахне літом. Таке тепло пам’ятають роками.", "rev": "Раніше й пікселі були більші. Може, час пограти в щось нове?", "do": "Згадай, що зачепило тебе в улюбленій грі, і візьми це в роботу."},
+{"id": "c07", "name": "Сім персонажів", "classic": "Сімка Кубків · Seven of Cups", "up": "Лицар, відьма, робот і ще четверо, усі чарівні. Та стартує хтось один.", "rev": "Час на вибір спливає, і добре: рука сама тягнеться до потрібного.", "do": "Опиши одну людину, для якої працюєш, без жодної цифри."},
+{"id": "c08", "name": "Висохле джерело", "classic": "Вісімка Кубків · Eight of Cups", "up": "Тут було гарно, та води вже нема. Іти далі не соромно, місяць посвітить.", "rev": "Озираєшся на кожному кроці, чи не закапало.", "do": "Обери день, коли припиниш шукати людей у вичерпаному місці."},
+{"id": "c09", "name": "П’ять зірок", "classic": "Дев’ятка Кубків · Nine of Cups", "up": "Сидиш задоволено, а над головою п’ять зірок. Бажання збулося, можна замуркотіти.", "rev": "Чотири зірки з п’яти, а думки лише про ту одну.", "do": "Прочитай уголос відгук, який найбільше тебе потішив."},
+{"id": "c10", "name": "Друга домівка", "classic": "Десятка Кубків · Ten of Cups", "up": "Веселка, хатинки, у кожному вікні світло. Люди тут не просто грають, вони тут живуть.", "rev": "На картинці веселка, а в чаті про дах, що протікає.", "do": "Дізнайся, завдяки чому люди лишаються з вами надовго."},
+{"id": "c11", "name": "Юна зіллярка", "classic": "Паж Кубків · Page of Cups", "up": "З пляшечки визирнула рибка й щось каже. Вона слухає, і саме тому чує більше за інших.", "rev": "Повірила рибці, а спитати людей забула.", "do": "Запитай одну людину, чому вона встановила ваш застосунок."},
+{"id": "c12", "name": "Лицар вітань", "classic": "Лицар Кубків · Knight of Cups", "up": "Зустрічає кожного біля брами й веде за руку до першої радості.", "rev": "Вітальна промова така довга, що гості вже пішли.", "do": "Прибери з початку один крок, без якого можна обійтися."},
+{"id": "c13", "name": "Цілителька когорт", "classic": "Королева Кубків · Queen of Cups", "up": "Бачить, хто засмутився, ще до того, як людина піде. Її зілля з уваги й терпіння.", "rev": "Лікує всіх, крім себе.", "do": "Знайди групу людей, яким зараз найважче, і полегши їм один крок."},
+{"id": "c14", "name": "Тихий алхімік", "classic": "Король Кубків · King of Cups", "up": "Навколо шторм, а в його колбі жодної брижі. Поруч із ним заспокоюються навіть графіки.", "rev": "Усміхається рівно, а кришка вже підстрибує.", "do": "Перш ніж відповісти на тривожне повідомлення, зроби перерву."},
+{"id": "s01", "name": "Чистий сигнал", "classic": "Туз Мечів · Ace of Swords", "up": "Меч вийшов із каменя, і все стало зрозуміло. Одна правдива цифра варта сотні гарних.", "rev": "Меч у руках, а замахуєшся на все підряд.", "do": "Сформулюй питання, на яке має відповісти твій звіт."},
+{"id": "s02", "name": "Сліпа зона", "classic": "Двійка Мечів · Two of Swords", "up": "Очі зав’язані, двоє дверей, підказок катма. Іноді краще постояти й дослухатися.", "rev": "Пов’язка сповзла, і виявилося, що одні двері намальовані.", "do": "Запиши, яких саме даних бракує для вибору."},
+{"id": "s03", "name": "Гіркий висновок", "classic": "Трійка Мечів · Three of Swords", "up": "Перевірка сказала «ні», і серцю боляче. Зате далі гратимеш без ілюзій.", "rev": "Рана гоїться, і висновок уже стає в пригоді.", "do": "Запиши, чого навчила невдача, одним спокійним реченням."},
+{"id": "s04", "name": "Режим сну", "classic": "Четвірка Мечів · Four of Swords", "up": "Герой спить, сердечка відновлюються. Це теж частина гри.", "rev": "Лежиш із заплющеними очима й подумки рахуєш ставки.", "do": "Лягай сьогодні спати на годину раніше."},
+{"id": "s05", "name": "Виграний аукціон", "classic": "П’ятірка Мечів · Five of Swords", "up": "Аукціон твій, мечі зібрано, а радіти чомусь нікому. Ціна теж має значення.", "rev": "Можна повернути меч і вибачитися, гра від цього краща.", "do": "Назви ціну, вище якої не підеш, навіть якщо дуже хочеться."},
+{"id": "s06", "name": "Паром між рівнями", "classic": "Шістка Мечів · Six of Swords", "up": "Старий рівень лишається позаду, попереду тихіше. Перевізник знає дорогу.", "rev": "Човен новий, а валізи зі старими звичками.", "do": "Переноси налаштування частинами й звіряй після кожної."},
+{"id": "s07", "name": "Шпигун у масці", "classic": "Сімка Мечів · Seven of Swords", "up": "Навшпиньки, з чужими мечами під пахвою. Підглядати в суперників корисно, а от нести все додому не варто.", "rev": "Маска сповзла. Чесно спитати було б простіше.", "do": "Знайди в чужій рекламі один прийом і вигадай власний."},
+{"id": "s08", "name": "Лабіринт звітів", "classic": "Вісімка Мечів · Eight of Swords", "up": "Стіни з таблиць, і кожен поворот схожий на попередній. А вихід, до речі, не замкнений.", "rev": "Глянеш згори, і стежка виявляється короткою.", "do": "Залиш у звіті п’ять рядків, а решту сховай на тиждень."},
+{"id": "s09", "name": "Червоні сни", "classic": "Дев’ятка Мечів · Nine of Swords", "up": "Навіть уві сні стрілки повзуть донизу. Уночі все здається більшим, ніж воно є.", "rev": "Світає, і чудовисько під ліжком виявляється капцем.", "do": "Прибери робочі застосунки з першого екрана телефона."},
+{"id": "s10", "name": "Повний нокаут", "classic": "Десятка Мечів · Ten of Swords", "up": "Десять із десяти, далі падати нікуди. Екран уже світлішає, починається новий раунд.", "rev": "Підводиш одну руку, і зала аплодує.", "do": "Розкажи комусь, як усе було, і попроси допомогти з першим кроком."},
+{"id": "s11", "name": "Юний слідопит", "classic": "Паж Мечів · Page of Swords", "up": "Помічає слід там, де інші бачать пісок. Питає гостро, але від щирої цікавості.", "rev": "Знайшов сліди, пішов за ними, а вони власні.", "do": "Простеж шлях однієї людини від показу реклами до покупки."},
+{"id": "s12", "name": "Мисливець за сигналом", "classic": "Лицар Мечів · Knight of Swords", "up": "Почув писк на радарі й уже летить крізь вітер. Швидкий розум, гострий меч.", "rev": "Гнався за сигналом, а то пищав чайник.", "do": "Почекай добу, перш ніж робити висновок із нової цифри."},
+{"id": "s13", "name": "Вартова метрик", "classic": "Королева Мечів · Queen of Swords", "up": "Повз неї не проскочить жодна прикрашена цифра. Говорить прямо, і їй за це дякують.", "rev": "Меч такий гострий, що ніхто не наважується підійти зі звітом.", "do": "Скажи правду про слабке місце, спершу згадавши сильне."},
+{"id": "s14", "name": "Суддя рівнів", "classic": "Король Мечів · King of Swords", "up": "Зважує, думає і лише тоді опускає меч. Його рішенням довіряють, бо вони однакові для всіх.", "rev": "Вирок готовий, а свідків ще не слухали.", "do": "Домовся з командою, за якою умовою кампанію вимикають."},
+{"id": "p01", "name": "Перша оплата", "classic": "Туз Пентаклів · Ace of Pentacles", "up": "Маленький кристал, а світить на всю печеру. З нього все й починається.", "rev": "Кристал блимає, та його закрили банером.", "do": "Пройди шлях до оплати й полічи зайві кроки."},
+{"id": "p02", "name": "Жонглер лімітів", "classic": "Двійка Пентаклів · Two of Pentacles", "up": "Два кристали в повітрі, хвилі під ногами, а ти ще й пританцьовуєш. Рівновага це рух.", "rev": "Третій кристал був зайвий.", "do": "Перенеси частину ліміту туди, де сьогодні жвавіше."},
+{"id": "p03", "name": "Спільний рівень", "classic": "Трійка Пентаклів · Three of Pentacles", "up": "Один несе цеглу, друга креслить, третій тримає драбину. Разом виходить міст.", "rev": "Кожен збудував чудову третину мосту, але в різних місцях.", "do": "Покажи продуктовій команді, яких людей приводить реклама."},
+{"id": "p04", "name": "Дракон-ощадник", "classic": "Четвірка Пентаклів · Four of Pentacles", "up": "Обійняв кристали всіма лапами, і йому затишно. Берегти вміє, а от гратися ще вчиться.", "rev": "Лапа розтулилася, один кристал покотився в добрі руки.", "do": "Виділи маленьку суму на спробу, якої трохи боїшся."},
+{"id": "p05", "name": "Холодний старт", "classic": "П’ятірка Пентаклів · Five of Pentacles", "up": "Сніг, вітер, даних іще жодних. Поруч світиться віконце, постукай.", "rev": "Відлига! Перші сліди на снігу вже видно.", "do": "Попроси поради в того, хто вже запускався з нуля."},
+{"id": "p06", "name": "Роздача бонусів", "classic": "Шістка Пентаклів · Six of Pentacles", "up": "Кому кристал, кому два, і кожному стільки, скільки треба. Щедрість із розумом повертається.", "rev": "Бонуси роздано всім, хто голосно просив.", "do": "Дай більше тому джерелу, яке приводить вдячних людей."},
+{"id": "p07", "name": "Кристали ростуть", "classic": "Сімка Пентаклів · Seven of Pentacles", "up": "Посаджено давно, а виросло вже по коліно. Терпіння тут найкраще добриво.", "rev": "Викопуєш щодня, щоб подивитися, чи росте.", "do": "Признач день, коли оціниш кампанію, і до того не чіпай."},
+{"id": "p08", "name": "Кузня ставок", "classic": "Вісімка Пентаклів · Eight of Pentacles", "up": "Стук, іще стук, і кожен кристал трохи рівніший за попередній. Майстерність любить повтори.", "rev": "Кристал відшліфовано так, що його вже не видно.", "do": "Поліпши сьогодні одну дрібницю і запиши, що змінилося."},
+{"id": "p09", "name": "Рівень для себе", "classic": "Дев’ятка Пентаклів · Nine of Pentacles", "up": "Гамак, папуга, кристали виблискують на сонці. Усе працює, а ти нарешті відпочиваєш.", "rev": "Гамак є, папуга є, а ноутбук чомусь теж тут.", "do": "Подаруй собі вечір без жодного кабінету."},
+{"id": "p10", "name": "Родинний замок", "classic": "Десятка Пентаклів · Ten of Pentacles", "up": "Три покоління, два пси й повна комора. Збудоване з любов’ю стоїть довго.", "rev": "За скарб сперечаються ті, хто його не копав.", "do": "Опиши свій найкращий підхід так, щоб ним скористалися інші."},
+{"id": "p11", "name": "Збирач кристалів", "classic": "Паж Пентаклів · Page of Pentacles", "up": "Знайшов один і розглядає, наче то ціла планета. З такої уваги виростає майстерність.", "rev": "Так пильно дивився на кристал, що прогавив печеру.", "do": "Розберися до кінця з одним терміном, який досі плутаєш."},
+{"id": "p12", "name": "Терплячий шахтар", "classic": "Лицар Пентаклів · Knight of Pentacles", "up": "Кирка, ліхтарик і рівний ритм. Він не найшвидший, зате докопується.", "rev": "Копає старанно, але повз жилу.", "do": "Перевір напрям, перш ніж витрачати решту тижневого ліміту."},
+{"id": "p13", "name": "Садівниця цінності", "classic": "Королева Пентаклів · Queen of Pentacles", "up": "У її печері тепло, і кристали ростуть, як квіти. Дбає про кожен, і всім вистачає.", "rev": "Полила всіх, а власна чашка суха.", "do": "Подбай про одну річ, завдяки якій людям зручніше платити."},
+{"id": "p14", "name": "Повелитель печер", "classic": "Король Пентаклів · King of Pentacles", "up": "Нажив багато, а головне, знає чому. Його спокій зроблено з давніх правильних рішень.", "rev": "Рахує блискітки, а в печері протяг.", "do": "Порахуй, скільки людина приносить за пів року, а не за день."}
+];
+</script>
+<script>
+// Спільна механіка розкладів. Аудиторія, тексти й посилання приходять у CFG, карти в CARDS.
+{
+const $=i=>document.getElementById(i),by=Object.fromEntries(CARDS.map(c=>[c.id,c]));
+const MON=['Січень','Лютий','Березень','Квітень','Травень','Червень','Липень','Серпень','Вересень','Жовтень','Листопад','Грудень'];
+const img=id=>`cards/${id}.webp`,KEY='taro-'+CFG.id+'-1',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=e=>e.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});
+let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+st.d??={};if(!CFG.spreads.some(s=>s.id===st.tab))st.tab=CFG.spreads[0].id;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+function shuffled(){const a=CARDS.map(c=>c.id);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const spread=()=>CFG.spreads.find(s=>s.id===st.tab);
+// Перший місяць: поточний, а з 16 числа вже наступний.
+function months(n){const t=new Date,s=t.getMonth()+(t.getDate()>15?1:0);return [...Array(n)].map((_,i)=>{const d=new Date(t.getFullYear(),s+i,1);return [d.getMonth(),d.getFullYear()]})}
+function deal(){const s=spread(),a=shuffled(),y=s.lead&&a.find(i=>i[0]==='m'),n=s.months||s.pos.length;
+ const ids=(y?[y]:[]).concat(a.filter(i=>i!==y).slice(0,n));
+ return st.d[s.id]={c:ids.map(i=>[i,Math.random()<.3?1:0]),open:[],m:s.months?months(s.months):0}}
+const cur=()=>st.d[st.tab]??deal();
+const mean=(c,r)=>r?c.rev:c.up,suit=c=>c.id[0]==='m'?CFG.major:`${CFG.suits[c.id[0]].name}: ${CFG.suits[c.id[0]].lens}.`;
+function slots(){const s=spread(),d=cur(),k=s.lead?1:0;return d.c.map((x,i)=>{
+ if(k&&!i)return {x,i,t:s.lead[0],q:s.lead[1],lead:1};
+ if(d.m){const [m,y]=d.m[i-k];return {x,i,t:MON[m]+(y!==d.m[0][1]?' '+y:''),q:s.year?CFG.quarters[Math.floor(m/3)]:s.pos[i-k]}}
+ return {x,i,t:s.pos[i][0],q:s.pos[i][1]}})}
+function draw(fresh=-1){const s=spread(),d=cur(),T=$('table');
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===s.id));
+ $('st').textContent=s.title;$('sd').textContent=s.text;T.className='n'+Math.min(d.c.length,5)+(s.lead?' led':'');
+ T.innerHTML=slots().map(({x,i,t,q,lead})=>{const c=by[x[0]],o=d.open.includes(i),r=x[1];
+  return `<article class="${lead?'big':''}"><button class="c ${o&&r?'rv':''} ${o&&(i===fresh||fresh===99)?'new':''}" data-i="${i}" aria-label="${o?'Роздивитися карту '+c.name:'Відкрити карту: '+t}"><img src="${img(o?c.id:'back')}" width="560" height="960" alt="${o?c.name+(r?', перевернута':''):'Сорочка карти'}"></button><div class="txt"><h3>${t}</h3><p class="q">${q}</p>${o?`<p><b>${c.name}${r?' (перевернута)':''}.</b> ${mean(c,r)}</p><p class="step"><b>Крок:</b> ${c.do}</p>`:''}</div></article>`}).join('');
+ $('all').hidden=d.open.length===d.c.length;$('copy').hidden=!d.open.length;$('totalk').hidden=d.open.length<d.c.length;$('said').textContent=''}
+$('tabs').innerHTML=CFG.spreads.map(s=>`<button data-t="${s.id}"><b>${s.tab}</b><span>${s.count}</span></button>`).join('');
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){st.tab=b.dataset.t;cur();save();draw()}};
+$('table').onclick=e=>{const b=e.target.closest('.c');if(!b)return;const i=+b.dataset.i,d=cur();
+ if(d.open.includes(i))return show(...d.c[i]);
+ d.open.push(i);save();draw(i);$('table').children[i].querySelector('.c').focus({preventScroll:true})};
+$('all').onclick=()=>{const d=cur();d.open=d.c.map((_,i)=>i);save();draw(99)};
+$('again').onclick=()=>{deal();save();draw();go($('play'))};
+$('start').onclick=()=>go($('play'));
+$('totalk').onclick=()=>go($('talk'));
+function show(id,r){const c=by[id];$('dg').innerHTML=`<img src="${img(id)}" width="560" height="960" alt=""><div><h2 id="dn">${c.name}</h2><p>${c.classic}</p><p><b>${r?'Перевернута':'Пряма'}, як у твоєму розкладі.</b> ${mean(c,r)}</p><p><b>${r?'Пряма':'Перевернута'}.</b> ${mean(c,1-r)}</p><p>${suit(c)}</p><p><b>Крок:</b> ${c.do}</p></div>`;$('dlg').showModal();$('dlg').scrollTop=0}
+$('close').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+const text=()=>{const d=cur();return [CFG.title,spread().title,...slots().filter(s=>d.open.includes(s.i)).map(({x,t})=>`${t}: ${by[x[0]].name}${x[1]?' (перевернута)':''}`)].join('\n')};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('said').textContent='Скопійовано'}catch{$('said').textContent='Не вдалося скопіювати'}};
+// Заявка нічого не зберігає: відкриває Telegram з готовим повідомленням.
+$('lead').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim();
+ const m=['Хочу професійний розклад на консультації.','Ім’я: '+v('name'),'Контакт: '+v('contact'),'Чим займаюся: '+v('job'),'Надаю згоду на оброблення моїх персональних даних.'];
+ if(cur().open.length)m.push('',text());
+ const a=document.createElement('a');a.href=`https://t.me/${CFG.links.telegram}?text=`+encodeURIComponent(m.join('\n'));a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove();
+ const l=a.cloneNode();l.textContent='натисни сюди';$('fnote').replaceChildren('Лишилося надіслати повідомлення в Telegram. Якщо він не відкрився, ',l,'.')};
+$('pay').innerHTML=CFG.links.mono?`<a class="btn" target="_blank" rel="noopener" href="${CFG.links.mono}">Забрати колоду${CFG.links.price?', '+CFG.links.price:''}</a>`:'<button class="btn" disabled>Забрати колоду</button><span>Оплата відкриється незабаром.</span>';
+$('suits').innerHTML=Object.values(CFG.suits).map(s=>`<li><b>${s.name}</b> ${s.lens}</li>`).join('');
+draw();
+}
+</script>
+<script type="module">const h=self.claude?.hot,I=['name','contact','job'],$=i=>document.getElementById(i);addEventListener('input',()=>h?.snapshot(()=>Object.fromEntries(I.map(i=>[i,$(i).value]))),true);h?.ready(d=>I.forEach(i=>{if(d?.[i]&&!$(i).value)$(i).value=d[i]}))</script>
+</body></html>
