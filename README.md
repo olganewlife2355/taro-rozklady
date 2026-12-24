@@ -35,6 +35,7 @@
 - [Айтішники](https://olganewlife2355.github.io/taro-rozklady/it/)
 - [Телеком](https://olganewlife2355.github.io/taro-rozklady/telecom/)
 - [Банківські спеціалісти](https://olganewlife2355.github.io/taro-rozklady/bank/)
+- [Будівельники](https://olganewlife2355.github.io/taro-rozklady/builders/)
 - [Соло-інтерпренери](https://olganewlife2355.github.io/taro-rozklady/solo/)
 - [Коучі](https://olganewlife2355.github.io/taro-rozklady/coaches/)
 - [Перукарі](https://olganewlife2355.github.io/taro-rozklady/hairdressers/)
